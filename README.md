@@ -49,7 +49,7 @@ The JSON file has 21 top-level fields per record: `slug`, `brand`, `url`, `verti
 ## How records were selected
 
 - A case is listed only if it passed the 10x rule: its published, dated figures show a multiple of 10x or more within a window of up to 36 months.
-- The dataset holds the 26 published cases. No cases are unpublished or held.
+- The dataset holds the 26 published cases. Held or unpublished cases are not included.
 - Multiples are cut off at 10x from below and windows at 36 months from above. Medians describe qualifying cases.
 
 ## Limits
