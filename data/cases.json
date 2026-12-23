@@ -1,0 +1,3090 @@
+[
+ {
+  "slug": "allbirds",
+  "brand": "Allbirds",
+  "url": "https://www.allbirds.com",
+  "vertical": "Apparel & accessories",
+  "business_model": "DTC (online-first, retail stores added later)",
+  "one_liner": "Wool-sneaker brand launched March 2016 that went from about $16M revenue in 2016 to $193.7M in 2019, selling one hero shoe at launch through a DTC model (Axios figure for 2016 is from unnamed sources).",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 16000000,
+   "period": "CY2016 (partial year, launched 1 Mar 2016)",
+   "note": "Axios, citing multiple unnamed sources (Oct 2018). Not company-published; treat as an estimate. Consistent with Inc.'s 'about $100M total over first two years' (16M + about 80M).",
+   "value": 16000000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 193700000,
+   "period": "CY2019",
+   "note": "$193.7M net revenue per Allbirds' IPO filing as reported by CNBC (Aug 2021). Same metric type. Multiple about 12.1x. Period end to period end is exactly 36 months.",
+   "value": 193700000,
+   "currency": "USD"
+  },
+  "window_months": 36,
+  "levers": [
+   "Single hero product (Wool Runner) and a minimal range at nearly all $95 per pair",
+   "DTC online model with no wholesale at launch",
+   "Pre-validation via 2014 Kickstarter (about 1,064 pairs in four days)",
+   "Launch-day Time magazine profile and Silicon Valley word of mouth, then celebrity organic wear",
+   "VC and founder network funding and social posts in 2016"
+  ],
+  "channels": [
+   "Own website (DTC)",
+   "Press/PR",
+   "Word of mouth",
+   "Instagram",
+   "Company retail stores (San Francisco and New York by 2018; London Oct 2018)"
+  ],
+  "facts": {
+   "aov": "Nearly all shoes sold at $95 per pair; high tops $115 (CNBC, Dec 2018). Not a true AOV.",
+   "gross_margin_pct": null,
+   "funding": "$2.7M (Mar 2016, Lerer Hippeau-led), $7.3M (2016, Maveron-led), $50M (Oct 2018, T. Rowe Price-led); $77.5M raised in total by Dec 2018 per CNBC.",
+   "team_size": "Nearly 150 full-time employees (Inc., Dec 2018).",
+   "other": "Reported as profitable in 2016 and 2017 (Axios). 2020 revenue $219.3M, 89% digital; repeat customers 53% of 2020 sales (CNBC)."
+  },
+  "timeline": [
+   {
+    "date": "2014-03",
+    "event": "Kickstarter for Wool Runner raises nearly $120K in four days."
+   },
+   {
+    "date": "2016-03-01",
+    "event": "Public launch with a $2.7M seed round; Time magazine profile the same day."
+   },
+   {
+    "date": "2016",
+    "event": "Revenue about $16M (Axios sources); $7.3M round from Maveron."
+   },
+   {
+    "date": "2017",
+    "event": "Revenue about $80M; Wool Loungers launch in April."
+   },
+   {
+    "date": "2018-10",
+    "event": "$50M round led by T. Rowe Price at a reported $1.4B valuation."
+   },
+   {
+    "date": "2019",
+    "event": "Revenue $193.7M."
+   },
+   {
+    "date": "2021-08",
+    "event": "Files for IPO."
+   }
+  ],
+  "steal_checklist": [
+   "Validate demand cheaply (crowdfunding or pre-orders) before building inventory.",
+   "Launch one excellent product and a simple price point to make operations and messaging clear.",
+   "Seed the product in a tight, influential community (here Silicon Valley) and let word of mouth spread outward.",
+   "Line up a press hit for launch day so early traffic converts.",
+   "Control manufacturing and distribution so you can keep improving the product from customer feedback."
+  ],
+  "mistakes_or_risks": [
+   "The 2016 base ($16M) is a partial year, comes from a single Axios report citing unnamed sources, and was never confirmed by the company, so the 12.1x multiple depends on an estimate.",
+   "The company lost money in 2019 and 2020 (net loss $14.5M and $25.9M per its IPO filing as reported by CNBC)."
+  ],
+  "evidence_level": "Reported",
+  "sources": [
+   {
+    "title": "Sources: Allbirds is profitable",
+    "publisher": "Axios",
+    "url": "https://www.axios.com/2018/10/15/sources-allbirds-profits",
+    "date": "2018-10-15",
+    "supports": "Revenue jumped from $16M in 2016 to about $80M in 2017; profitable in 2016 and 2017 (unnamed sources)."
+   },
+   {
+    "title": "Comfy Shoes Helped Allbirds Become a $1.4 Billion Company",
+    "publisher": "Inc.",
+    "url": "https://www.inc.com/cameron-albert-deitch/allbirds-2018-company-of-the-year-nominee.html",
+    "date": "2018-12-04",
+    "supports": "About $100M total revenue over first two years (consistent with, but not an independent statement of, the 16M + 80M figures); Kickstarter details differ from CNBC. About 150 employees; DTC launch March 2016; $50M round."
+   },
+   {
+    "title": "Sustainable shoe maker Allbirds files for IPO and reveals continued losses",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2021/08/31/shoe-maker-allbirds-files-for-ipo-and-reveals-continued-losses.html",
+    "date": "2021-08-31",
+    "supports": "Revenue $193.7M in 2019 and $219.3M in 2020 per SEC filing; losses; 89% digital; repeat customers."
+   },
+   {
+    "title": "How Allbirds went from Silicon Valley fashion staple to a $1.4 billion sneaker start-up",
+    "publisher": "CNBC Make It",
+    "url": "https://www.cnbc.com/make-it/2018/12/14/allbirds-went-from-silicon-valley-staple-to-billion-sneaker-startup.html",
+    "date": "2018-12-18",
+    "supports": "$95 price, DTC model, Kickstarter, Time profile, funding rounds, about $80M 2017 revenue (citing Axios)."
+   },
+   {
+    "title": "Allbirds Form S-1",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1653909/000162828021017824/allbirdss-1.htm",
+    "date": "2021-08-31",
+    "supports": "Net revenue $126.0M (2018), $193.7M (2019), $219.3M (2020)."
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 12.1,
+  "status": "published",
+  "vertical_raw": "Apparel, accessories & lifestyle gear (footwear)"
+ },
+ {
+  "slug": "amazon",
+  "brand": "Amazon.com",
+  "url": "https://www.amazon.com",
+  "vertical": "Online retail & marketplaces",
+  "business_model": "Online-first retailer (direct, own fulfillment)",
+  "one_liner": "Net sales rose from $15.7M in FY1996 to $610.0M in FY1998 (about 38.7x in 24 months) while the customer base went from 180K to 6.2M accounts.",
+  "start_metric": {
+   "type": "net sales",
+   "value_usd": 15746000,
+   "period": "FY1996 (Dec 1996)",
+   "note": "$15,746K per FY1998 10-K selected data; $15.7M in 1997 shareholder letter",
+   "value": 15746000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "net sales",
+   "value_usd": 609996000,
+   "period": "FY1998 (Dec 1998)",
+   "note": "$609,996K per FY1998 10-K",
+   "value": 609996000,
+   "currency": "USD"
+  },
+  "window_months": 24,
+  "levers": [
+   "Product-line expansion (music Jun 1998, video Nov 1998, gift/electronics/toys store Nov 1998)",
+   "International stores (UK and Germany)",
+   "Repeat-customer flywheel (repeat orders 46% Q4 1996 to 58% Q4 1997 to 64% Q4 1998)",
+   "Portal and distribution partnerships (AOL, Yahoo!, Netscape)",
+   "Associates (affiliate) program passing 200,000 members",
+   "Heavy marketing reinvestment ($6.1M in 1996, $40.5M in 1997, $133.0M in 1998) funded by IPO and debt"
+  ],
+  "channels": [
+   "Direct web",
+   "Affiliate/Associates",
+   "Portal partnerships",
+   "Email/repeat purchase"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": null,
+   "funding": "IPO May 1997; $75M loan Dec 1997; ~$326M gross senior discount notes May 1998",
+   "team_size": "158 (end 1996) -> 614 (end 1997) -> ~2,100 (end 1998)",
+   "other": "Net loss $31M in 1997, $124.5M in 1998 (incl. $50.2M acquisition costs); marketing was 27% of sales in 1997 and 22% in 1998"
+  },
+  "timeline": [
+   {
+    "date": "1996-12",
+    "event": "FY1996 net sales $15.7M, 180K cumulative customer accounts"
+   },
+   {
+    "date": "1997-05",
+    "event": "Initial public offering"
+   },
+   {
+    "date": "1997-12",
+    "event": "FY1997 sales $147.8M (+838%); 1.51M accounts; $75M loan"
+   },
+   {
+    "date": "1998-05",
+    "event": "~$326M senior discount notes issued"
+   },
+   {
+    "date": "1998-06",
+    "event": "Music store launched"
+   },
+   {
+    "date": "1998-11",
+    "event": "Video store and expanded holiday gift store launched"
+   },
+   {
+    "date": "1998-12",
+    "event": "FY1998 sales $610.0M; 6.2M accounts; 64% of Q4 orders from repeat customers"
+   }
+  ],
+  "steal_checklist": [
+   "Reinvest early revenue into marketing and selection while it still compounds repeat purchase rates; track repeat-order share as the leading indicator.",
+   "Add adjacent categories once a core category has proven customer trust (books -> music -> video -> gifts) rather than launching all at once.",
+   "Build an affiliate program early so third-party sites send traffic you pay for only on sale.",
+   "Raise capital in stages that match the spend plan (IPO, then bank loan, then bonds) so growth is not capped by cash.",
+   "Publish customer and repeat metrics to investors as proof the unit economics are improving (marketing as a share of sales fell 27% to 22%)."
+  ],
+  "mistakes_or_risks": [
+   "Net loss widened to $124.5M in 1998; growth was financed by external capital and debt.",
+   "Acquisition costs ($50.2M in 1998) inflated losses and added integration risk."
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Amazon.com Form 10-K for FY1998",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001018724/000089102099000375/0000891020-99-000375.txt",
+    "date": "1999",
+    "supports": "Net sales $15,746K (1996), $147,787K (1997), $609,996K (1998); marketing expense; funding; employees"
+   },
+   {
+    "title": "Amazon.com Announces Financial Results Fourth Quarter 1998",
+    "publisher": "Amazon.com (press release)",
+    "url": "https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-announces-financial-results-fourth-quarter-1998/",
+    "date": "1999-01-25",
+    "supports": "1998 net sales $610.0M vs $147.8M; 6.2M customers; 64% repeat orders"
+   },
+   {
+    "title": "Amazon.com's Sales and Losses Soar in 1998",
+    "publisher": "Publishers Weekly",
+    "url": "https://www.publishersweekly.com/pw/print/19990201/27824-pw-amazon-com-s-sales-and-losses-soar-in-1998.html",
+    "date": "1999-02-01",
+    "supports": "1998 sales $610M up 312.7%; net loss; Associates >200,000 members"
+   },
+   {
+    "title": "Amazon's original 1997 letter to shareholders",
+    "publisher": "Amazon (aboutamazon.com)",
+    "url": "https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders",
+    "date": "1998",
+    "supports": "Sales $15.7M in 1996 to $147.8M in 1997; accounts 180K to 1.51M; headcount 158 to 614; repeat orders"
+   },
+   {
+    "title": "Amazon.com 1997 annual report filing",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/0000891020-98-000600.txt",
+    "date": "1998",
+    "supports": "1996 and 1997 sales; IPO May 1997 and $75M loan"
+   }
+  ],
+  "confidence": "high",
+  "multiple": 38.7,
+  "status": "published",
+  "vertical_raw": "Online marketplace / books, music, video"
+ },
+ {
+  "slug": "beyond-meat",
+  "brand": "Beyond Meat",
+  "url": "https://www.beyondmeat.com",
+  "vertical": "Food & beverage",
+  "business_model": "retail-first",
+  "one_liner": "Plant-based meat maker whose net revenues grew from $16.2M in 2016 to $297.9M in 2019 through grocery meat-aisle placement, restaurant chains and an IPO.",
+  "start_metric": {
+   "type": "net revenues",
+   "value_usd": 16182000,
+   "period": "FY2016",
+   "note": "S-1 summary financial data: net revenues $16,182K for 2016.",
+   "value": 16182000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "net revenues",
+   "value_usd": 297897000,
+   "period": "FY2019",
+   "note": "FY2019 10-K and earnings release: $297.9M (earnings table $297,897K).",
+   "value": 297897000,
+   "currency": "USD"
+  },
+  "window_months": 36,
+  "levers": [
+   "Placement of the Beyond Burger in the grocery meat case rather than the vegan aisle",
+   "Restaurant and QSR partnerships (Carl's Jr., A&W Canada, TGI Fridays, Dunkin)",
+   "Distribution expansion to about 77,000 outlets in 65+ countries by end 2019",
+   "New products (Beyond Sausage, Beyond Beef)",
+   "IPO in May 2019"
+  ],
+  "channels": [
+   "Grocery retail",
+   "Restaurants and foodservice",
+   "International distributors",
+   "Amazon Fresh/DTC (minor)"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": "20 (2018 only; negative in 2016 and 2017)",
+   "funding": "Net cash from financing $31.9M (2016), $55.4M (2017), $76.2M (2018), mainly preferred stock and debt (S-1); IPO May 2019",
+   "team_size": "472 full-time employees including contractors at Dec 31, 2019 (FY2019 10-K)",
+   "other": "Gross margin is negative in 2016 and 2017 and about 20% in 2018 (calculated from S-1: $17.6M gross profit on $87.9M)."
+  },
+  "timeline": [
+   {
+    "date": "2016",
+    "event": "Net revenues $16.2M with negative gross profit."
+   },
+   {
+    "date": "2017",
+    "event": "Net revenues $32.6M."
+   },
+   {
+    "date": "2018",
+    "event": "Net revenues $87.9M (+170%); Europe launch in August via distributors."
+   },
+   {
+    "date": "2019-04",
+    "event": "S-1/A cites about 30,000 distribution points and Burger in about 15,000 grocery stores."
+   },
+   {
+    "date": "2019-05",
+    "event": "IPO prices at $25 a share."
+   },
+   {
+    "date": "2019-12",
+    "event": "Full-year 2019 net revenues $297.9M; about 77,000 outlets."
+   }
+  ],
+  "steal_checklist": [
+   "Place the product where the substitute lives (meat case) to borrow its shopper traffic.",
+   "Pair retail with a few visible restaurant launches to create social proof and trial.",
+   "Fund scale with staged equity and debt rounds sized to capacity, not marketing alone.",
+   "Use distributors to open new countries before building local teams.",
+   "Report distribution points as a leading metric alongside revenue."
+  ],
+  "mistakes_or_risks": [
+   "Heavy losses and negative gross margin in the early years.",
+   "Sales of the Beyond Burger were still about 64% of 2019 gross revenues and the company has reported net losses almost every period since inception (FY2019 10-K).",
+   "In 2018 three distributors accounted for about 66% of net revenues (UNFI 32%, DOT 21%, Sysco 13%; S-1/A)."
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Beyond Meat S-1/A registration statement",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1655210/000162828019004543/beyondmeats-1a5.htm",
+    "date": "2019-04-30",
+    "supports": "Net revenues $16,182K (2016), $32,581K (2017), $87,934K (2018); gross profit; financing; distribution points."
+   },
+   {
+    "title": "Beyond Meat Form 10-K for fiscal year 2019",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1655210/000162828020003841/bynd201910k.htm",
+    "date": "2020-02-27",
+    "supports": "Net revenues $297.9M in 2019; 472 employees; about 77,000 outlets in 65+ countries."
+   },
+   {
+    "title": "Plant-based meat startup Beyond Meat prices at $25 a share ahead of IPO",
+    "publisher": "Fox Business",
+    "url": "https://foxbusiness.com/features/plant-based-meat-startup-beyond-meat-ipo",
+    "date": "2019-05-02",
+    "supports": "Independent confirmation of $16.2M (2016) to $87.9M (2018); $25 IPO price."
+   },
+   {
+    "title": "Beyond Meat Is Planning to Invest in Growth in 2020",
+    "publisher": "The Motley Fool",
+    "url": "https://fool.com/investing/2020/02/28/beyond-meat-is-planning-to-invest-in-growth-in-202.aspx",
+    "date": "2020-02-28",
+    "supports": "Independent confirmation of full-year 2019 revenue of $297.9M."
+   }
+  ],
+  "confidence": "high",
+  "multiple": 18.4,
+  "status": "published",
+  "vertical_raw": "Food & Beverage (plant-based meat)"
+ },
+ {
+  "slug": "blue-apron",
+  "brand": "Blue Apron",
+  "url": "https://www.blueapron.com",
+  "vertical": "Food & beverage",
+  "business_model": "DTC subscription",
+  "one_liner": "Meal-kit subscription company whose net revenue rose from $77.8M in 2014 to $795.4M in 2016.",
+  "start_metric": {
+   "type": "net revenue",
+   "value_usd": 77800000,
+   "period": "FY2014",
+   "note": "Per S-1/424B4 (June 2017)",
+   "value": 77800000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "net revenue",
+   "value_usd": 795400000,
+   "period": "FY2016",
+   "note": "About 10.2x FY2014; 2015 was $340.8M",
+   "value": 795400000,
+   "currency": "USD"
+  },
+  "window_months": 24,
+  "levers": [
+   "Subscription meal kits with high repeat purchase (92% of 2016 revenue from repeat orders)",
+   "Heavy paid customer acquisition",
+   "Own fulfillment centers and supplier network to scale volume",
+   "Marketing spend focused on acquiring new customers, with orders per customer and AOV used to model payback (424B4)"
+  ],
+  "channels": [
+   "Paid acquisition",
+   "Email",
+   "Social",
+   "DTC web subscription"
+  ],
+  "facts": {
+   "aov": "$57.23 in Q1 2017 (range $57.12-$59.40 across 2015-2016 quarters)",
+   "gross_margin_pct": null,
+   "funding": "Nearly $200M raised before IPO; 2015 round led by Fidelity (TechCrunch)",
+   "team_size": "5,028 full-time employees at Dec 31, 2016 (1,051 at Dec 2014)",
+   "other": "Net loss $54.9M in 2016; 1.04M customers as of March 2017 quarter"
+  },
+  "timeline": [
+   {
+    "date": "2014",
+    "event": "Net revenue $77.8M, 1,051 employees"
+   },
+   {
+    "date": "2015",
+    "event": "Net revenue $340.8M (+338%)"
+   },
+   {
+    "date": "2016",
+    "event": "Net revenue $795.4M (+133%), net loss $54.9M"
+   },
+   {
+    "date": "2017-06-01",
+    "event": "Files S-1 and later IPOs at $10 a share"
+   }
+  ],
+  "steal_checklist": [
+   "Build a subscription with stable order value so payback on acquisition is predictable",
+   "Own the fulfillment chain to hold quality while volume multiplies",
+   "Track repeat-order share as the core health metric",
+   "Use a narrow AOV band to model marketing payback by cohort"
+  ],
+  "mistakes_or_risks": [
+   "Average revenue per customer fell from $265 to $236 (Q1 2016 to Q1 2017)",
+   "Persistent net losses and high acquisition cost",
+   "IPO priced at $10.00 a share (424B4), raising $300M gross, in the face of continued net losses ($30.8M, $47.0M, $54.9M in 2014-2016)"
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Blue Apron Form 424B4 prospectus (June 2017)",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1701114/000104746917004316/a2232581z424b4.htm",
+    "date": "2017-06-29",
+    "supports": "Net revenue $77.8M (2014), $340.8M (2015), $795.4M (2016); AOV; employees"
+   },
+   {
+    "title": "Blue Apron IPO S-1 made public",
+    "publisher": "Fortune",
+    "url": "https://fortune.com/2017/06/01/blue-apron-ipo-s1-public/",
+    "date": "2017-06-01",
+    "supports": "Revenue $77.8M in 2014 and $795.4M in 2016"
+   },
+   {
+    "title": "Meal kit startup Blue Apron files for IPO",
+    "publisher": "Food Dive",
+    "url": "https://www.fooddive.com/news/meal-kit-startup-blue-apron-files-for-ipo/444057/",
+    "date": "2017-06-02",
+    "supports": "Revenue $78M (2014) and $795M (2016)"
+   },
+   {
+    "title": "Meal ingredient delivery service Blue Apron files to go public",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2017/06/01/meal-ingredient-delivery-service-blue-apron-files-to-go-public",
+    "date": "2017-06-01",
+    "supports": "2015 revenue $341M, 2016 nearly $800M; funding nearly $200M"
+   }
+  ],
+  "confidence": "high",
+  "multiple": 10.2,
+  "status": "published",
+  "vertical_raw": "Food (meal kit subscription)"
+ },
+ {
+  "slug": "boat",
+  "brand": "boAt (Imagine Marketing)",
+  "url": "https://www.boat-lifestyle.com",
+  "vertical": "Consumer electronics",
+  "business_model": "Marketplace-first (Amazon/Flipkart over 85%) plus offline and own site",
+  "one_liner": "Indian audio and wearables brand whose audited revenue went from Rs 106 crore (FY18) to Rs 1,512 crore (FY21).",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": null,
+   "period": "FY2018 (year ended 31 Mar 2018)",
+   "note": "INR 1,064,087,720 (Rs 106.4 crore), revenue from operations, audited standalone; currency INR not USD. YourStory/RoC Rs 108 crore equals total revenue incl. other income (Rs 107.6 crore).",
+   "value": 1064087720,
+   "currency": "INR"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": null,
+   "period": "FY2021 (year ended 31 Mar 2021)",
+   "note": "INR 15,116,899,635 (Rs 1,511.7 crore), revenue from operations, audited standalone; 14.2x. The DRHP reports FY21 operating revenue of Rs 1,314 crore on a different basis (FY20 about Rs 541 crore implied vs Rs 700 crore standalone), so it is shown only as a cross-check, not a like-for-like multiple",
+   "value": 15116899635,
+   "currency": "INR"
+  },
+  "window_months": 36,
+  "levers": [
+   "Aggressive price-to-value audio products for young Indians",
+   "Marketplace-first distribution (Amazon, Flipkart, Myntra)",
+   "Celebrity and cricketer endorsements",
+   "Rapid launches across wireless audio (earbuds, neckbands, speakers); wearables began in FY21 and were about 4% of sales",
+   "Offline add-on via Croma shop-in-shops (about 20% of sales early)"
+  ],
+  "channels": [
+   "Amazon",
+   "Flipkart",
+   "Myntra",
+   "Croma/offline",
+   "Own website"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": null,
+   "funding": "Over US$116m across six rounds (Fireside, Qualcomm Ventures, Warburg Pincus, InnoVen) per Inc42; first round Rs 6 crore from Fireside",
+   "team_size": null,
+   "other": "FY19 revenue Rs 239.4 crore, FY20 Rs 700.4 crore (audited standalone); marketplaces Rs 1,128 crore of FY21 DRHP sales; boAt brand launched 2016 (entity incorporated Nov 2013)"
+  },
+  "timeline": [
+   {
+    "date": "2016",
+    "event": "boAt brand launched by Aman Gupta and Sameer Mehta (operating entity Imagine Marketing incorporated Nov 2013)"
+   },
+   {
+    "date": "FY2018",
+    "event": "Revenue Rs 106 crore audited"
+   },
+   {
+    "date": "FY2019",
+    "event": "Revenue Rs 239 crore"
+   },
+   {
+    "date": "FY2020",
+    "event": "Revenue Rs 700 crore"
+   },
+   {
+    "date": "FY2021",
+    "event": "Revenue Rs 1,512 crore standalone"
+   },
+   {
+    "date": "2022",
+    "event": "DRHP filed for IPO"
+   }
+  ],
+  "steal_checklist": [
+   "Launch on the dominant marketplaces first and let their traffic do acquisition",
+   "Price against unbranded imports with a recognisable brand and design",
+   "Add endorsements for youth credibility once unit economics work",
+   "Expand into adjacent categories from the same customer base once the core line scales",
+   "Keep offline as a modest add-on, not the base"
+  ],
+  "mistakes_or_risks": [
+   "Over 85% marketplace dependence leaves margin and visibility exposed to platform rules"
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Imagine Marketing Pvt Ltd audited financial statements FY2019 (revenue FY19 Rs 2,394,401,482; FY18 Rs 1,064,087,720)",
+    "publisher": "boAt / Imagine Marketing (company-published audit report by BSR & Co.)",
+    "url": "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/IML_-_Auditors_Report_and_BS_Standalone_-_FY_2019.pdf",
+    "date": "2019-09-27",
+    "supports": "FY18 revenue from operations Rs 106.4 crore"
+   },
+   {
+    "title": "Imagine Marketing Pvt Ltd audited financial statements FY2021 (revenue FY21 Rs 15,116,899,635)",
+    "publisher": "boAt / Imagine Marketing (company-published audit report)",
+    "url": "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/IML_-_Auditors_Report_and_BS_Standalone_-_FY_2021.pdf",
+    "date": "2021",
+    "supports": "FY21 revenue from operations Rs 1,511.7 crore"
+   },
+   {
+    "title": "boAt DRHP: 5 charts that explain the IPO-bound D2C brand's financial health",
+    "publisher": "Inc42",
+    "url": "https://inc42.com/buzz/boat-drhp-5-charts-that-explain-ipo-bound-d2c-brands-financial-health",
+    "date": "2021/2022",
+    "supports": "FY21 operating revenue Rs 1,314 crore, marketplaces over 85% of sales, funding over $116m"
+   },
+   {
+    "title": "Music and millennials: how boAt tripled its revenues in a year (RoC filings: FY17 Rs 27 crore, FY18 Rs 108 crore)",
+    "publisher": "YourStory (mirrored on boat-lifestyle.com)",
+    "url": "https://www.boat-lifestyle.com/blogs/news/music-and-millennials-how-boat-tripled-its-revenues-in-a-year-and-now-sells-4-products-every-minute",
+    "date": "2019-01",
+    "supports": "FY18 revenue about Rs 108 crore; marketplace and Croma channels; Fireside round"
+   }
+  ],
+  "confidence": "high",
+  "multiple": 14.2,
+  "status": "published",
+  "vertical_raw": "Consumer electronics / audio and wearables (India)"
+ },
+ {
+  "slug": "brooklinen",
+  "brand": "Brooklinen",
+  "url": "https://www.brooklinen.com",
+  "vertical": "Home & kitchen",
+  "business_model": "DTC",
+  "one_liner": "Brooklyn DTC luxury-bedding brand launched on Kickstarter in 2014 that reached about $25M revenue in 2016 with word-of-mouth, email and paid social.",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 517223,
+   "period": "FY2014",
+   "note": "Crain's New York Fast 50 2018 lists 2014 revenue of $517,223 (flagged in the list as possibly an estimate); Digiday states about $500,000 in the first year. Brand launched April 2014, so this is a partial first year. Digiday's '$500,000 in the first year' may refer to the first 12 months rather than calendar 2014; Crain's lists $517,223 for 2014.",
+   "value": 517223,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 25000000,
+   "period": "FY2016",
+   "note": "NY Post: $25M revenue in 2016; Inverse: more than $25M in 2016.",
+   "value": 25000000,
+   "currency": "USD"
+  },
+  "window_months": 24,
+  "levers": [
+   "Kickstarter pre-orders ($236,888) as launch demand test",
+   "Hand-delivered sheets with notes to editors, bloggers and influencers",
+   "Word-of-mouth and referral from backers",
+   "Facebook and Instagram ads, half paid and half organic",
+   "Email segmentation and testing",
+   "NYC subway advertising with trackable promo codes",
+   "Bootstrapped until $10M Series A in March 2017"
+  ],
+  "channels": [
+   "Own site",
+   "Facebook",
+   "Instagram",
+   "Email",
+   "NYC subway ads",
+   "PR and influencers"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": null,
+   "funding": "Bootstrapped plus $236,888 Kickstarter; $10M Series A led by FirstMark Capital in March 2017 (Inc., NY Post)",
+   "team_size": "3 people in the early marketing team (Digiday)",
+   "other": "2015 revenue $2.3M-$2.5M (Digiday, Inverse), so 2015 to 2016 alone was about 10x. Crain's Fast 50 2018 lists 2017 revenue of $47.9M."
+  },
+  "timeline": [
+   {
+    "date": "2014-04",
+    "event": "Launches on Kickstarter, raising $236,888 against a $50,000 goal."
+   },
+   {
+    "date": "2014",
+    "event": "First-year revenue of roughly $0.5M."
+   },
+   {
+    "date": "2015",
+    "event": "Revenue about $2.3M-$2.5M; subway station takeover ad test."
+   },
+   {
+    "date": "2016",
+    "event": "Revenue above $25M with about 150,000 customers."
+   },
+   {
+    "date": "2017-03",
+    "event": "Raises $10M Series A from FirstMark Capital; first outside capital."
+   }
+  ],
+  "steal_checklist": [
+   "Use a Kickstarter-style preorder to prove demand and seed early reviewers before stocking inventory.",
+   "Hand-deliver product to the exact editors and creators your customer reads, with a personal note.",
+   "Run measurable offline media with unique promo codes so each placement can be tracked.",
+   "Keep marketing in house with a split of paid and organic social until payback is understood.",
+   "Invest early in email segmentation and A/B testing."
+  ],
+  "mistakes_or_risks": [
+   "Start year is a partial year (April launch), which inflates the multiple.",
+   "Revenue figures come from the CEO and a Crain's list, not audited accounts; Crain's and Inverse differ on 2017 ($47.9M reported vs $60M projected).",
+   "Early marketing leaned on Facebook and Instagram (half paid, half organic per Digiday), so growth depended on those platforms."
+  ],
+  "evidence_level": "Reported",
+  "sources": [
+   {
+    "title": "Brooklinen Fast 50, 2018",
+    "publisher": "Crain's New York Business",
+    "url": "https://www.crainsnewyork.com/recognitions/brooklinen-fast-50-2018/",
+    "date": "2018-10-14",
+    "supports": "2014 revenue $517,223; 2017 revenue $47.9M (9,154% growth); 500,000 customers."
+   },
+   {
+    "title": "How Brooklinen used word-of-mouth to grow a $15 mil. bedding business",
+    "publisher": "Digiday",
+    "url": "https://digiday.com/marketing/brooklinen-used-word-mouth-grow-15m-bedding-business",
+    "date": "2016-07-20",
+    "supports": "Revenue from about $500,000 in the first year to $2.3M in 2015; marketing channels and team."
+   },
+   {
+    "title": "Bedding startup raises $10M to try and keep up with high demand",
+    "publisher": "New York Post",
+    "url": "http://nypost.com/2017/03/17/bedding-startup-raises-10m-to-try-and-keep-up-with-high-demand",
+    "date": "2017-03-17",
+    "supports": "Self-funded; $25M revenue in 2016 with 150,000 customers; $10M round led by FirstMark."
+   },
+   {
+    "title": "Brooklinen CEO Rich Fulop Reveals the Biggest Lies in the Sheets Game",
+    "publisher": "Inverse",
+    "url": "https://inverse.com/article/38358-brooklinen-rich-fulop-interview",
+    "date": "2017-11-13",
+    "supports": "Closed 2015 with $2.5M and 2016 with more than $25M; expected $60M in 2017."
+   },
+   {
+    "title": "This Husband-and-Wife Duo Built a $30 Million Startup",
+    "publisher": "Inc.",
+    "url": "https://inc.com/emily-canal/brooklinen-millennials.html",
+    "date": "2017-03-16",
+    "supports": "Kickstarter raised $236,888 on a $50,000 ask; $10M Series A from FirstMark."
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 48.3,
+  "status": "published",
+  "vertical_raw": "Home goods (bedding)"
+ },
+ {
+  "slug": "celsius",
+  "brand": "Celsius",
+  "url": "https://www.celsius.com",
+  "vertical": "Food & beverage",
+  "business_model": "retail-first",
+  "one_liner": "Functional energy drink whose reported revenue went from $130.7M in FY2020 to $1,318M in FY2023, helped by a Pepsi distribution deal and wider retail distribution.",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 130725777,
+   "period": "FY2020 (year ended 2020-12-31)",
+   "note": "Total revenue per Form 10-K for FY2021 (comparative column); MarketScreener reports $130.73M.",
+   "value": 130725777,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 1318000000,
+   "period": "FY2023 (year ended 2023-12-31)",
+   "note": "Total revenue of about $1,318.0M per Form 10-K FY2023 and 8-K earnings release. Multiple is 10.08x, a narrow pass; window is exactly 36 months between fiscal year-ends.",
+   "value": 1318000000,
+   "currency": "USD"
+  },
+  "window_months": 36,
+  "levers": [
+   "PepsiCo distribution agreement (Aug 2022) with a $550M preferred equity investment",
+   "Gained distribution points and more SKUs per location in North America (per 10-K)",
+   "Major retailer presence and direct-store-delivery network expansion (FY2021 10-K)",
+   "Fitness and vending channels recovering from COVID closures (2021)",
+   "E-commerce sales through Amazon and retail partner sites"
+  ],
+  "channels": [
+   "Mass and grocery retail",
+   "Convenience",
+   "Direct store delivery distributors",
+   "Fitness and vending",
+   "Amazon / e-commerce",
+   "International distributors"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": 48.0,
+   "funding": "Pepsi invested $550M in Series A preferred stock, Aug 2022 (10-K FY2023)",
+   "team_size": "765 employees at 2023-12-31 (10-K FY2023)",
+   "other": "Gross margin 46.6% in 2020, 40.8% in 2021, 41.4% in 2022, 48.0% in 2023. Pepsi accounted for 59.4% of 2023 net revenue (customer concentration risk). Revenue: 2021 $314.3M, 2022 $653.6M."
+  },
+  "timeline": [
+   {
+    "date": "2020-12",
+    "event": "FY2020 revenue $130.7M (gross margin 46.6%)"
+   },
+   {
+    "date": "2021-12",
+    "event": "FY2021 revenue $314.3M, up 140%"
+   },
+   {
+    "date": "2022-08",
+    "event": "Distribution agreement with Pepsi; $550M investment"
+   },
+   {
+    "date": "2022-12",
+    "event": "FY2022 revenue $653.6M"
+   },
+   {
+    "date": "2023-12",
+    "event": "FY2023 revenue about $1,318M, up 102%; gross margin 48.0%"
+   }
+  ],
+  "steal_checklist": [
+   "Win a strategic distribution partner whose route-to-market multiplies your doors.",
+   "Grow both doors and SKUs per door; the filing credits both.",
+   "Keep an e-commerce channel running alongside retail to learn faster and add volume.",
+   "Track margin each year; Celsius saw it dip with raw-material and freight costs, then recover through sourcing."
+  ],
+  "mistakes_or_risks": [
+   "More than half of 2023 revenue came from a single distributor, Pepsi.",
+   "Gross margin fell in 2021 due to input and freight costs.",
+   "Brand was already public and about 15 years old, so this is not a from-zero launch."
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Celsius Holdings Form 10-K FY2021",
+    "publisher": "U.S. SEC EDGAR (Celsius Holdings filing)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341766/000095017022003965/celh-20211231.htm",
+    "date": "2022-03-16",
+    "supports": "FY2020 revenue $130,725,777 and FY2021 $314,271,559; 2020 gross margin 46.6%; growth drivers"
+   },
+   {
+    "title": "Celsius Holdings Reports Earnings Results for the Full Year Ended December 31, 2021",
+    "publisher": "MarketScreener",
+    "url": "https://ca.marketscreener.com/quote/stock/CELSIUS-HOLDINGS-INC-35018550/news/Celsius-Holdings-Inc-Reports-Earnings-Results-for-the-Full-Year-Ended-December-31-2021-39639272",
+    "date": "2022-01-14",
+    "supports": "Independent restatement of FY2020 revenue $130.73M and FY2021 $314.27M"
+   },
+   {
+    "title": "Celsius Holdings Form 10-K FY2023",
+    "publisher": "U.S. SEC EDGAR (Celsius Holdings filing)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341766/000134176624000015/celh-20231231.htm",
+    "date": "2024-02",
+    "supports": "FY2023 revenue $1,318.0M, 2022 $653.6M, 48.0% gross margin, 765 employees, Pepsi deal and 59.4% concentration"
+   },
+   {
+    "title": "Celsius Holdings, Inc. Reports Stellar Revenue Growth in Q4 and Full-Year 2023",
+    "publisher": "GuruFocus (via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/news/celsius-holdings-inc-reports-stellar-113157022.html",
+    "date": "2024-02-29",
+    "supports": "FY2023 revenue $1,318M, up 102% from $654M (independent publisher confirming end metric)"
+   },
+   {
+    "title": "Celsius Q4 and FY2023 earnings press release (8-K ex. 99.1)",
+    "publisher": "U.S. SEC EDGAR (Celsius Holdings filing)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341766/000134176624000016/q4andfy2023earningspressre.htm",
+    "date": "2024-02-29",
+    "supports": "Record FY2023 revenue $1,318M vs $654M in 2022"
+   }
+  ],
+  "confidence": "high",
+  "multiple": 10.1,
+  "status": "published",
+  "vertical_raw": "food & beverage"
+ },
+ {
+  "slug": "chobani",
+  "brand": "Chobani",
+  "url": "https://www.chobani.com",
+  "vertical": "Food & beverage",
+  "business_model": "Retail-first",
+  "one_liner": "Greek yogurt maker that went from $23M revenue in 2008 to $633.9M in 2011 (Inc. 500|5000 rank 117, +2,662%).",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 23000000,
+   "period": "FY2008",
+   "note": "Inc. 500|5000 2012 list data (implied by Inc.'s own 2,662% three-year growth figure) and Dairy Foods (Dec 2012), which reports 2008 sales of $22.9M. Company-supplied, not audited; Dairy Foods may draw on the same company data.",
+   "value": 23000000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 633900000,
+   "period": "FY2011",
+   "note": "Inc. 500|5000 2012 data ($633.9M); Inc.'s own article says 'over $600 million' for 2011; CFO.com cites ~$700M run-rate in late 2011.",
+   "value": 633900000,
+   "currency": "USD"
+  },
+  "window_months": 36,
+  "levers": [
+   "Mainstream supermarket distribution rather than specialty-only stores (SBA 2012)",
+   "Word-of-mouth: customers told friends and family, pulling in more Northeast grocery accounts (SBA 2012)",
+   "New formats beyond the 6 oz cup: Chobani Champions kid-size 3.5 oz and three-flavor Club Packs (SBA 2012)",
+   "Reinvested most profits in capacity: new distribution warehouse, and an Idaho plant ($128M planned per CFO.com 2011)"
+  ],
+  "channels": [
+   "Supermarkets"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": null,
+   "funding": "Founder borrowed just over $1M (SBA and Key Bank) to buy a closing Kraft plant; no outside investors (Fortune 2013)",
+   "team_size": "1,265 employees (Inc. 2012); ~150 to ~1,000 during 2010-2011 (CFO.com)",
+   "other": "First shipment Oct 2007 (five flavors) to one Long Island store (SBA 2012); Fortune reports $1B annual revenue about five years later"
+  },
+  "timeline": [
+   {
+    "date": "2007-10",
+    "event": "First shipment to a Long Island grocery store"
+   },
+   {
+    "date": "2008",
+    "event": "Revenue $23M"
+   },
+   {
+    "date": "2011",
+    "event": "Revenue $633.9M; ~1.6M cases a week at South Edmeston plant"
+   },
+   {
+    "date": "2012",
+    "event": "Ranks #117 on Inc. 500|5000"
+   }
+  ],
+  "steal_checklist": [
+   "Take a niche product into mainstream grocery early instead of staying in specialty",
+   "Start with a handful of flavors in one store, then let customer word-of-mouth pull in more accounts",
+   "Add formats (kid size, multipacks) once the core cup is selling",
+   "Buy or build production capacity to match shelf wins"
+  ],
+  "mistakes_or_risks": [
+   "Start/end figures are company-supplied (Inc. 500|5000 and trade press), not company filings",
+   "Fast scaling strained quality and supply (CFO.com notes product boom)"
+  ],
+  "evidence_level": "Reported",
+  "sources": [
+   {
+    "title": "Big Bet on Greek Yogurt, Big Payoff",
+    "publisher": "Inc.",
+    "url": "https://www.inc.com/maeghan-ouimet/inc-5000-applicant-of-the-week-chobani.html",
+    "date": "2012-06-04",
+    "supports": "2011 revenue over $600M; three-year growth 2,662%; first case shipped to a Long Island store in 2007"
+   },
+   {
+    "title": "Chobani Ranks No. 117 on the 2012 Inc. 500|5000",
+    "publisher": "Turkofamerica (Inc. data reprint)",
+    "url": "https://turkofamerica.com/u-s/industries/item/361-chobani-ranks-no-117-on-the-2012-inc-500-5000",
+    "date": "2012",
+    "supports": "2008 revenue $23M, 2011 revenue $633.9M, growth 2,662%, 1,265 employees (reprint of Inc. list data)"
+   },
+   {
+    "title": "Chobani is Dairy Food's 2012 Processor of the Year",
+    "publisher": "Dairy Foods",
+    "url": "https://www.dairyfoods.com/articles/89107-chobani-is-dairy-foods-2012-processor-of-the-year",
+    "date": "2012-12-19",
+    "supports": "By 2008 83 employees and sales of $22.9 million; first cup on shelves 2007"
+   },
+   {
+    "title": "Chobani Selected as SBA's 2012 National Entrepreneurial Success of the Year",
+    "publisher": "U.S. Small Business Administration (Wayback copy)",
+    "url": "https://web.archive.org/web/20140911001653/http:/www.sba.gov/offices/district/ny/syracuse/success-stories/chobani-selected-sbas-2012-national-entrepreneurial-success-year",
+    "date": "2012-05",
+    "supports": "October 2007 first shipment of five flavors to one Long Island store; mass grocery distribution; word-of-mouth demand; Champions and Club Packs formats; profits reinvested in capacity"
+   },
+   {
+    "title": "Contending with a product boom at Chobani",
+    "publisher": "CFO.com",
+    "url": "https://www.cfo.com/news/contending-with-a-product-boom-at-chobani/667674/",
+    "date": "2011",
+    "supports": "~$700M revenues at time of interview (late 2011); production 300K to 1.6M cases/week; head count about 150 to about 1,000; $128M Twin Falls plant"
+   },
+   {
+    "title": "The yogurt company growing as fast as Google and Facebook",
+    "publisher": "Fortune",
+    "url": "https://fortune.com/2013/06/10/the-yogurt-company-growing-as-fast-as-google-and-facebook/",
+    "date": "2013-06-10",
+    "supports": "Funding via SBA/Key Bank loan of just over $1M, no investors; $1B annual revenue within five years"
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 27.6,
+  "status": "published",
+  "vertical_raw": "Food / Greek yogurt"
+ },
+ {
+  "slug": "crocs",
+  "brand": "Crocs",
+  "url": "https://www.crocs.com",
+  "vertical": "Apparel & accessories",
+  "business_model": "Hybrid (wholesale/retail partners, own kiosks and stores, web)",
+  "one_liner": "Foam clog brand whose revenue grew from $13.5M in 2004 to $354.7M in 2006 (26x in 24 months).",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 13520000,
+   "period": "FY2004",
+   "note": "Consolidated revenues $13,520K per FY2006 10-K selected data",
+   "value": 13520000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 354728000,
+   "period": "FY2006",
+   "note": "Revenues $354,728K; about 26x FY2004 (FY2006 10-K, Statements of Operations)",
+   "value": 354728000,
+   "currency": "USD"
+  },
+  "window_months": 24,
+  "levers": [
+   "Acquisition of Foam Creations (June 2004) to own the Croslite material",
+   "Rapid international rollout (non-US sales $112.5M in 2006 vs $8.1M in 2005)",
+   "Own retail kiosks plus wholesale to many doors",
+   "Frequent new styles and colors",
+   "IPO in Feb 2006 to fund expansion"
+  ],
+  "channels": [
+   "Wholesale",
+   "Own retail kiosks",
+   "International distributors",
+   "Web"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": "56.5% (FY2006)",
+   "funding": null,
+   "team_size": "About 2,900 employees at Dec 31, 2006",
+   "other": "Net income $64.4M in 2006"
+  },
+  "timeline": [
+   {
+    "date": "2004-06",
+    "event": "Acquired Foam Creations"
+   },
+   {
+    "date": "2005",
+    "event": "Revenue $108.6M (about 8x 2004)"
+   },
+   {
+    "date": "2006-02",
+    "event": "IPO"
+   },
+   {
+    "date": "2006",
+    "event": "Revenue $354.7M, international $112.5M"
+   }
+  ],
+  "steal_checklist": [
+   "Own or lock up the proprietary material or process before scaling the product",
+   "Combine owned kiosks (brand control, impulse sales) with wholesale reach",
+   "Open international markets in parallel once US demand is proven",
+   "Release many color and style variants so one hero product keeps selling",
+   "Hold gross margin above 55% so growth throws off cash"
+  ],
+  "mistakes_or_risks": [
+   "Limited product line: the FY2006 10-K lists dependence on a limited number of footwear models as a risk factor"
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Crocs Form 10-K for FY2006",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1334036/000110465907025001/a07-7262_110k.htm",
+    "date": "2007-03",
+    "supports": "Revenues $13,520K (2004), $108,581K (2005), $354,728K (2006); gross margin 56.5%; ~2,900 employees; int'l $8.1M (2005) -> $112.5M (2006); Foam Creations acquired June 2004; IPO closed Feb 13, 2006; net income $64,417K",
+    "verified_quote": "Revenues $ 354,728 $ 108,581 $ 13,520 | gross profit was $200.6 million, or 56.5% of revenues | $13.5 million in revenues in the year ended December 31, 2004, to $354.7 million | In June 2004, we acquired Foam Creations | approximately $112.5 million, or 31.7% of our revenues outside of the U.S."
+   }
+  ],
+  "confidence": "high",
+  "multiple": 26.2,
+  "status": "published",
+  "vertical_raw": "Apparel and footwear",
+  "notes_verification": "FY2007 $847.4M and FY2005 IR press-release figures dropped: IR pages return 403 and the numbers are not in the FY2006 10-K."
+ },
+ {
+  "slug": "dollar-shave-club",
+  "brand": "Dollar Shave Club",
+  "url": "https://www.dollarshaveclub.com",
+  "vertical": "Beauty & personal care",
+  "business_model": "DTC subscription",
+  "one_liner": "Razor-subscription company that launched with a $4,500 viral video in March 2012; reported revenue went from about $4M in 2012 to $152M in 2015 (Unilever statement), before Unilever acquired it in 2016.",
+  "start_metric": {
+   "type": "annual revenue",
+   "value_usd": 4000000,
+   "period": "FY2012 (launched 2012-03-06, so a partial year)",
+   "note": "Company-reported: founder Michael Dubin quoted in Fortune, March 2015. Entrepreneur (2017) gives $6M for 2012; using the lower $4M figure still clears 10x, and so does $6M (about 25x).",
+   "value": 4000000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "annual revenue",
+   "value_usd": 152000000,
+   "period": "FY2015",
+   "note": "Company-reported: Unilever statement on the acquisition (CNBC, 2016-07-20). Unaudited.",
+   "value": 152000000,
+   "currency": "USD"
+  },
+  "window_months": 36,
+  "levers": [
+   "Viral launch video (about $4,500 to produce) used as launch and fundraising asset",
+   "Subscription ('club') model with recurring razor shipments",
+   "Paid media grew in importance over the early organic launch traffic; the CEO said TV probably drives the most awareness (AdExchanger, 2013)",
+   "Content and community: MEL magazine, in-box pamphlet, podcast, consumer panels",
+   "Product range expansion to 30+ products in five categories"
+  ],
+  "channels": [
+   "YouTube / viral video",
+   "Paid social and digital",
+   "TV",
+   "Email / subscription",
+   "Content (MEL magazine)"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": null,
+   "funding": "Reported more than $160M venture capital raised by July 2016 (Fortune, cited on CNBC page); $1M seed announced March 2012",
+   "team_size": "205 employees at the time of the Unilever acquisition (Entrepreneur, 2017)",
+   "other": "About 300,000 active members in Sept 2013 (AdExchanger). Reported $1B cash acquisition by Unilever (Fortune report, price not disclosed by Unilever). 2013 revenue $19M and 2014 revenue $65M per Dubin."
+  },
+  "timeline": [
+   {
+    "date": "2011",
+    "event": "Beta site run from Dubin's apartment for about eight months"
+   },
+   {
+    "date": "2012-03-06",
+    "event": "Relaunch with the viral video; $1M seed round closed the same day"
+   },
+   {
+    "date": "2012-12",
+    "event": "FY2012 revenue about $4M (founder-reported)"
+   },
+   {
+    "date": "2013-09",
+    "event": "About 300,000 active members; paid media becoming the larger growth driver"
+   },
+   {
+    "date": "2014-12",
+    "event": "FY2014 revenue $65M (founder-reported), after $19M in 2013"
+   },
+   {
+    "date": "2015-12",
+    "event": "FY2015 revenue $152M (Unilever statement)"
+   },
+   {
+    "date": "2016-07-20",
+    "event": "Unilever announces acquisition; on track for more than $200M in 2016"
+   }
+  ],
+  "steal_checklist": [
+   "Make one low-cost, shareable launch asset that states the pain point bluntly, and use it for both customer acquisition and investor interest.",
+   "Sell a repeat-purchase staple on subscription so each acquired customer produces recurring revenue.",
+   "Let launch buzz carry the first months, then build a paid-media engine before the organic spike decays.",
+   "Add adjacent products and content to raise value per member once the core product has reach."
+  ],
+  "mistakes_or_risks": [
+   "Start-year figure is inconsistent across publishers ($4M vs $6M); the 2012 base is a partial year.",
+   "A refunded exfoliating-cloth product affected 64,000 buyers (Entrepreneur), a reminder that range expansion creates quality risk."
+  ],
+  "evidence_level": "Reported",
+  "sources": [
+   {
+    "title": "Dollar Shave Club founding (Fortune interview with Michael Dubin)",
+    "publisher": "Fortune",
+    "url": "https://fortune.com/2015/03/10/dollar-shave-club-founding/",
+    "date": "2015-03-10",
+    "supports": "Founder quotes: $4M revenue in 2012, $19M in 2013, $65M in 2014; March 2012 relaunch; $4,500 video"
+   },
+   {
+    "title": "Unilever buys Dollar Shave Club; co-founder Michael Dubin to remain CEO",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2016/07/20/unilever-buys-dollar-shave-club-co-founder-michael-dubin-to-remain-ceo.html",
+    "date": "2016-07-20",
+    "supports": "Unilever statement: 2015 revenue $152M, on track for $200M+ in 2016; Fortune-reported $1B price and $160M+ raised"
+   },
+   {
+    "title": "How Dollar Shave Club's Founder Built a $1 Billion Company That Changed the Industry",
+    "publisher": "Entrepreneur",
+    "url": "https://www.entrepreneur.com/growing-a-business/how-dollar-shave-clubs-founder-built-a-1-billion-company/290539",
+    "date": "2017-03-28",
+    "supports": "Levers (video, subscription, content), 205 employees, 3M+ members; conflicting 2012 revenue of $6M"
+   },
+   {
+    "title": "Dollarshaveclub.com CEO sees a fifty-fifty future in paid media, viral video",
+    "publisher": "AdExchanger",
+    "url": "https://www.adexchanger.com/ecommerce-2/dollarshaveclub-com-ceo-sees-a-fifty-fifty-future-in-paid-media-viral-video/",
+    "date": "2013-09-16",
+    "supports": "Launch date March 6, 2012; ~300k members; paid media vs organic split; TV as awareness driver"
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 38.0,
+  "status": "published",
+  "vertical_raw": "home, pet & consumer goods (men's grooming)"
+ },
+ {
+  "slug": "fitbit",
+  "brand": "Fitbit",
+  "url": "https://www.fitbit.com",
+  "vertical": "Consumer electronics",
+  "business_model": "Retail-first hybrid (retail and distributors plus DTC and corporate wellness)",
+  "one_liner": "Wearable activity tracker maker whose revenue rose from $14.5M in 2011 to $745.4M in 2014 and then IPO'd.",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 14500000,
+   "period": "FY2011",
+   "note": "Net revenue per S-1/A (June 2015)",
+   "value": 14500000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 745400000,
+   "period": "FY2014",
+   "note": "Net revenue per S-1/A; about 51x FY2011",
+   "value": 745400000,
+   "currency": "USD"
+  },
+  "window_months": 36,
+  "levers": [
+   "Broad retail and distributor reach (Best Buy, Amazon, Wynit Distribution)",
+   "New product launches (2013 new products brought $141.1M)",
+   "International expansion (stated strategy in the S-1; contribution not quantified)",
+   "Corporate wellness channel"
+  ],
+  "channels": [
+   "Retail",
+   "Distributors",
+   "Amazon",
+   "Corporate wellness",
+   "DTC web"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": "Above 48% average over eight quarters excluding recall quarter (Rock Health analysis)",
+   "funding": "Under $70M venture financing (Rock Health)",
+   "team_size": null,
+   "other": "Devices sold: 1.3M (2012), 4.5M (2013), 10.9M (2014). Top five retailers/distributors about 49% of 2014 revenue."
+  },
+  "timeline": [
+   {
+    "date": "2011",
+    "event": "Revenue $14.5M"
+   },
+   {
+    "date": "2012",
+    "event": "Revenue $76.4M, 1.3M devices sold"
+   },
+   {
+    "date": "2013",
+    "event": "Revenue $271.1M, 4.5M devices; Force product recall cut revenue by $30.6M"
+   },
+   {
+    "date": "2014",
+    "event": "Revenue $745.4M, net income $131.8M"
+   },
+   {
+    "date": "2015-05-07",
+    "event": "Files S-1 for IPO"
+   }
+  ],
+  "steal_checklist": [
+   "Win the biggest electronics retailers and distributors early so volume does not depend on your own site",
+   "Launch new products: in 2013 new products contributed $141.1M of the $194.7M revenue increase",
+   "Open B2B (corporate wellness) as a second channel alongside retail",
+   "Pair the hardware with a connected platform (the S-1 describes a 'connected health and fitness platform'), but note retention was flagged as a weakness",
+   "Grew on under $70M of venture financing (Rock Health)"
+  ],
+  "mistakes_or_risks": [
+   "Top five retailers/distributors made up about half of revenue (concentration)",
+   "Force recall cut revenue by $30.6M in 2013 and $8.1M in 2014",
+   "Sole contract manufacturer (Flextronics) creates supply dependence"
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Fitbit Form S-1/A (June 2015)",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1447599/000119312515223928/d875679ds1a.htm",
+    "date": "2015-06-16",
+    "supports": "Revenue of $14.5M (2011), $76.4M, $271.1M and $745.4M (2014); 255% growth 2012-13; retailer concentration"
+   },
+   {
+    "title": "9 things we learned from Fitbit's IPO filing",
+    "publisher": "BuzzFeed News",
+    "url": "https://www.buzzfeednews.com/article/matthewzeitlin/9-things-we-learned-from-fitbits-ipo-filing",
+    "date": "2015-05-07",
+    "supports": "2011 revenue $14.5M, 2014 revenue $745M, 10.9M devices in 2014"
+   },
+   {
+    "title": "Deconstructing the Fitbit IPO and S-1",
+    "publisher": "Rock Health",
+    "url": "https://rockhealth.com/deconstructing-fitbit-s-1/",
+    "date": "2015-05-11",
+    "supports": "Gross margin above 48%, under $70M venture funding; notes retention weakness in the software platform"
+   }
+  ],
+  "confidence": "high",
+  "multiple": 51.4,
+  "status": "published",
+  "vertical_raw": "Consumer hardware / wearables"
+ },
+ {
+  "slug": "gymshark",
+  "brand": "Gymshark",
+  "url": "https://www.gymshark.com",
+  "vertical": "Apparel & accessories",
+  "business_model": "DTC",
+  "one_liner": "UK gym-wear brand that grew UK-filed revenue from about £8.7M (FY2015) to about £103M (FY2018) by seeding gym influencers and selling only through its own site.",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": null,
+   "period": "FY2015 (12 months to 31 Jul 2015)",
+   "note": "£8.7M GBP (not converted; value_usd left null to avoid an FX guess). Figure comes from Companies House accounts as transcribed by Craft.co and an SBO Financial teardown; one other outlet rounds it to £9M.",
+   "value": 8700000.0,
+   "currency": "GBP"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": null,
+   "period": "FY2018 (12 months to 31 Jul 2018)",
+   "note": "£103.1M-£103.2M GBP (Craft.co £103.1M; Drapers and Retail Gazette £103.2M). Same metric type (annual revenue/turnover). Multiple = 103.2/8.7 = 11.9x.",
+   "value": 103200000.0,
+   "currency": "GBP"
+  },
+  "window_months": 36,
+  "levers": [
+   "Gifting and seeding product to up-and-coming gym influencers on YouTube and Facebook before influencer marketing was common",
+   "Instagram-led social media marketing (more than 4M followers by 2020)",
+   "Pure DTC through its own website, which kept gross margin around 72% and avoided wholesale receivables",
+   "Rapid international expansion (178 countries by FY2018)",
+   "Pure DTC meant no wholesale receivables and little outside capital; analysts disagree on how supplier-financed the model was (MENAbytes: negative cash conversion cycle; SBO Financial: about +48 days at FY2019)"
+  ],
+  "channels": [
+   "Own website (DTC)",
+   "Instagram",
+   "YouTube",
+   "Facebook",
+   "Influencers/athlete ambassadors"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": 71.8,
+   "funding": "Bootstrapped through FY2018; first outside equity was a General Atlantic growth equity investment in Aug 2020 at roughly a £1bn valuation (SBO teardown).",
+   "team_size": null,
+   "other": "FY2018 gross margin 71.8% (Craft.co transcription of accounts). FY2018 operating profit about £18.1M (Drapers). FY2016 £12.8M, FY2017 £40.5M per Craft.co; FY2019 £176M per SBO teardown."
+  },
+  "timeline": [
+   {
+    "date": "2012",
+    "event": "Ben Francis launches the brand as a teenager, hand-making clothes and selling online."
+   },
+   {
+    "date": "FY2015 (to Jul 2015)",
+    "event": "Revenue about £8.7M."
+   },
+   {
+    "date": "FY2016 (to Jul 2016)",
+    "event": "Revenue about £12.8M."
+   },
+   {
+    "date": "FY2017 (to Jul 2017)",
+    "event": "Revenue about £40.5M, roughly triple the prior year."
+   },
+   {
+    "date": "FY2018 (to Jul 2018)",
+    "event": "Revenue about £103M, profit about £18M, sales in 178 countries."
+   },
+   {
+    "date": "2018-08",
+    "event": "Press reports Gymshark is talking to advisers; industry sources value it at £300-400M."
+   },
+   {
+    "date": "FY2019 (to Jul 2019)",
+    "event": "Revenue about £176M."
+   },
+   {
+    "date": "2020-08",
+    "event": "General Atlantic invests in a growth equity round at around a £1bn valuation."
+   }
+  ],
+  "steal_checklist": [
+   "Seed product to many small, credible niche creators early, before the channel gets expensive, rather than paying a few big names.",
+   "Sell only on your own site while you can, so you keep margin and the customer data, and bring in retail later.",
+   "Run working capital tightly: selling direct removes wholesale receivables, which helps cash generation (SBO Financial reported about 6% operating cash flow margin at FY2019).",
+   "Build a brand community identity (the audience wants to be seen in it) rather than a plain product catalogue.",
+   "Hire an experienced CEO and finance lead at the early stage so operations keep up with the growth."
+  ],
+  "mistakes_or_risks": [
+   "A large share of demand depended on social platforms and influencer relationships, which can shift with algorithm or trend changes.",
+   "SBO Financial estimates distribution costs at about 20% of revenue, booked below gross margin; adding them to cost of sales brings margins in line with other apparel brands (analyst view)."
+  ],
+  "evidence_level": "Reported",
+  "sources": [
+   {
+    "title": "Gymshark Financials",
+    "publisher": "Craft.co",
+    "url": "https://craft.co/gymshark/financials",
+    "date": "2026-11-22 (accessed)",
+    "supports": "FY2015 revenue 8.7M GBP, FY2016 12.8M, FY2017 40.5M, FY2018 103.1M, FY2018 gross margin 71.8% (data aggregator transcribing filed accounts)."
+   },
+   {
+    "title": "Is Gymshark worth $1.4 Billion?",
+    "publisher": "SBO Financial via Medium",
+    "url": "https://medium.com/the-crunch/is-gymshark-worth-1-4-billion-6476ddabfae",
+    "date": "2020-09-03",
+    "supports": "Revenue from £8.7M in 2015 to £176M in 2019 using Companies House filings; influencer-seeding and DTC model; 20% distribution cost; General Atlantic round."
+   },
+   {
+    "title": "Gymshark is the UK's fastest-growing fashion company",
+    "publisher": "Drapers",
+    "url": "https://drapersonline.com/news/gymshark-is-the-uks-fastest-growing-fashion-company",
+    "date": "2019-04-09",
+    "supports": "Latest-year sales of £103.2M, profit £18.1M, 178 countries."
+   },
+   {
+    "title": "Gymshark to raise £175,000 for NHS via viral campaign",
+    "publisher": "FashionNetwork UK",
+    "url": "https://uk.fashionnetwork.com/news/Gymshark-to-raise-175-000-for-nhs-via-viral-campaign,1208454.html",
+    "date": "2020-04-20",
+    "supports": "In the year to 31 Jul 2018 revenue more than doubled from £41M to £103M; social media and influencers; 4M+ Instagram followers."
+   },
+   {
+    "title": "Gymshark reportedly in talks with advisers as sales triple",
+    "publisher": "TheIndustry.fashion",
+    "url": "https://www.theindustry.fashion/gymshark-reportedly-in-talks-with-advisers-as-sales-triple/",
+    "date": "2018-08-20",
+    "supports": "£40.5M tripled-sales figure and £300-400M valuation talk (this article labels £40.5M as year to Jul 2018; other sources show it is FY2017, so period labelling there is inconsistent)."
+   },
+   {
+    "title": "Gymshark in talks with advisers after sales skyrocket",
+    "publisher": "Retail Gazette",
+    "url": "https://www.retailgazette.co.uk/blog/2018/08/move-gymshark-fitness-e-tailer-talks-expansion-tripling-sales/",
+    "date": "2018-08-20",
+    "supports": "Turnover up 217% to £40.5M; forecast about £100M for the then-current year."
+   },
+   {
+    "title": "How Gymshark used negative cash conversion cycles to build a billion-dollar business",
+    "publisher": "MENAbytes",
+    "url": "https://www.menabytes.com/gymshark-negative-cash-conversion-cycle/",
+    "date": "2020-09-20",
+    "supports": "Growth from about £9M in 2015 to £176M in 2019 with minimal outside funding; argues for a negative cash conversion cycle (disputed by SBO Financial, about +48 days at FY2019)."
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 11.9,
+  "status": "published",
+  "vertical_raw": "Apparel, accessories & lifestyle gear"
+ },
+ {
+  "slug": "halo-top",
+  "brand": "Halo Top Creamery",
+  "url": "https://halotop.com",
+  "vertical": "Food & beverage",
+  "business_model": "Retail-first",
+  "one_liner": "Low-calorie, high-protein ice cream whose company-reported revenue grew from about $0.7M in 2014 to $49.1M in 2016 and which became the top-selling US ice cream pint in grocery stores by mid-2017 (IRI).",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 700000,
+   "period": "FY2014",
+   "note": "Company-reported to the LA Business Journal fastest-growing list (Nov 2017): from $700,000 in 2014 to $49.1M in 2016; figure is rounded.",
+   "value": 700000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 49100000,
+   "period": "FY2016",
+   "note": "Company-reported revenue: $49.1M per LA Business Journal (Nov 2017); about $49M per Inc. 5000 (Aug 2017). The $66.1M widely quoted for 2016 is IRI retail sales, not company revenue.",
+   "value": 49100000,
+   "currency": "USD"
+  },
+  "window_months": 24,
+  "levers": [
+   "Calorie count printed on front of pack",
+   "Higher protein and lower sugar than rivals",
+   "Organic social/Instagram and hashtag buzz, no paid social posts claimed",
+   "Press moment (GQ 10-day Halo Top story, 2016)",
+   "Vegan/non-dairy line from fan requests",
+   "Premium pricing vs. Breyers Delights"
+  ],
+  "channels": [
+   "Grocery retail",
+   "Social media/Instagram",
+   "Own scoop shop (Nov 2017)"
+  ],
+  "facts": {
+   "aov": "$4.89 average price per pint (2016, per Fortune)",
+   "gross_margin_pct": null,
+   "funding": "Bootstrapped; ~$1M from friends and family via promissory notes (Entrepreneur)",
+   "team_size": null,
+   "other": "13.5M+ pints in 2016 per Fortune; 2017 IRI sales $342.2M; ~34,000 US stores by 2018"
+  },
+  "timeline": [
+   {
+    "date": "2012",
+    "event": "Halo Top launches"
+   },
+   {
+    "date": "2015",
+    "event": "Packaging redesign after cease-and-desist; near-insolvent per founder"
+   },
+   {
+    "date": "2016",
+    "event": "Revenue reaches $49.1M (company-reported); CEO describes sales as up about 2,500% on 2015"
+   },
+   {
+    "date": "2017-08",
+    "event": "Breyers launches rival low-cal line"
+   },
+   {
+    "date": "2017",
+    "event": "Becomes #1 selling pint in US; $342.2M IRI sales"
+   },
+   {
+    "date": "2017-11",
+    "event": "First scoop shop opens in LA"
+   }
+  ],
+  "steal_checklist": [
+   "Put the key benefit number on the front of the pack",
+   "Fix product quality complaints early (recipe reworked with a university)",
+   "Feed fan flavor requests into the roadmap"
+  ],
+  "mistakes_or_risks": [
+   "Revenue figures are company-submitted to rankings (LA Business Journal, Inc. 5000) and unaudited; the often-quoted $66.1M is IRI retail sales, not revenue, and pint counts differ by source (13.5M, 17M, 28.8M)",
+   "Large incumbent copied the concept within a year"
+  ],
+  "evidence_level": "Reported",
+  "sources": [
+   {
+    "title": "Halo Top ice cream CEO healthy",
+    "publisher": "Fortune",
+    "url": "https://fortune.com/2017/08/02/halo-top-ice-cream-ceo-healthy/",
+    "date": "2017-08-02",
+    "supports": "13.5M pints at $4.89 (attributed to Fortune); CEO-stated ~2,500% growth; $66.1M is IRI retail sales, not company revenue"
+   },
+   {
+    "title": "Food Disruptor of the Year: Halo Top",
+    "publisher": "Food Dive",
+    "url": "https://www.fooddive.com/news/food-disruptor-of-the-year-halo-top/507262/",
+    "date": "2017-12-04",
+    "supports": "Tactics, timeline, #1 pint ranking, Breyers pricing; CEO-stated ~2,500% growth (the $66.1M cited is IRI retail sales)"
+   },
+   {
+    "title": "Before Halo Top Became One of America's Fastest-Growing Ice Cream Brands, It Was on the Verge of Death",
+    "publisher": "Entrepreneur",
+    "url": "https://www.entrepreneur.com/growing-a-business/before-halo-top-became-one-of-americas-fastest-growing-ice/315938",
+    "date": "2018",
+    "supports": "2017 sales $342.2M (IRI); bootstrapped funding; early distribution"
+   },
+   {
+    "title": "Digital Hot, Ice Cream Cool (LA Business Journal fastest-growing list)",
+    "publisher": "LA Business Journal",
+    "url": "https://labusinessjournal.com/news/weekly-news/digital-hot-ice-cream-cool",
+    "date": "2017-11-09",
+    "supports": "Company-reported revenue of $0.7M in 2014 and $49.1M in 2016"
+   },
+   {
+    "title": "2017 Inc. 5000: Halo Top Creamery",
+    "publisher": "Inc.",
+    "url": "https://www.inc.com/kaitlyn-wang/2017-inc5000-halo-top-creamery.html",
+    "date": "2017-08-16",
+    "supports": "About $49M 2016 revenue; about 21,000% three-year growth"
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 70.1,
+  "status": "published",
+  "vertical_raw": "Food / frozen dessert"
+ },
+ {
+  "slug": "hims-and-hers",
+  "brand": "Hims & Hers",
+  "url": "https://www.forhims.com",
+  "vertical": "Supplements & wellness",
+  "business_model": "DTC telehealth with subscriptions (hybrid: online plus later retail/SPAC-funded expansion)",
+  "one_liner": "Subscription telehealth and wellness brand that grew annual revenue from $26.7M (FY2018) to $271.9M (FY2021).",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 26679000,
+   "period": "FY2018 (year ended 2018-12-31)",
+   "note": "Audited, from S-1 (Feb 2021)",
+   "value": 26679000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 271900000,
+   "period": "FY2021 (year ended 2021-12-31)",
+   "note": "As reported in FY2021 10-K",
+   "value": 271900000,
+   "currency": "USD"
+  },
+  "window_months": 36,
+  "levers": [
+   "Subscription plans with over 90% recurring revenue (S-1)",
+   "Shift to higher-AOV customers and longer (multi-month) plans, lifting gross margin",
+   "Added adjacent care categories on the same customer base: primary care (Mar 2020) and behavioral health (Jun 2020), alongside sexual health, hair loss and dermatology",
+   "Brand-led marketing across social, search, TV and radio",
+   "Telehealth consultation bundled with Rx products"
+  ],
+  "channels": [
+   "DTC website",
+   "social media",
+   "online search",
+   "TV",
+   "radio"
+  ],
+  "facts": {
+   "aov": "$59 for nine months ended Sep 2020 vs $30 for the same period of 2019 (S-1)",
+   "gross_margin_pct": 75.2,
+   "funding": "Raised $52.0M in preferred stock after Dec 2019 (S-1); listed via business combination with Oaktree Acquisition Corp (S-1 text)",
+   "team_size": "41 employees (Dec 2018); 158 (Sep 2020); 398 (Dec 2021)",
+   "other": "Margin 2021 computed from 10-K: revenue $271.9M less cost of revenue $67.4M. Gross margin 29% in 2018 per S-1. Ratio is 10.19x, only just over the threshold; window is exactly 36 months year-end to year-end."
+  },
+  "timeline": [
+   {
+    "date": "2017",
+    "event": "First services launched"
+   },
+   {
+    "date": "2018",
+    "event": "FY2018 revenue $26.7M, 41 employees"
+   },
+   {
+    "date": "2019",
+    "event": "Revenue $82.6M (+209%)"
+   },
+   {
+    "date": "2020-03/06",
+    "event": "Launched primary care (Mar) and behavioral health (Jun) offerings"
+   },
+   {
+    "date": "2020",
+    "event": "Revenue $148.8M"
+   },
+   {
+    "date": "2021-01",
+    "event": "Business combination with Oaktree Acquisition Corp. closes on 20 Jan 2021; shares begin trading on the NYSE as HIMS"
+   },
+   {
+    "date": "2021",
+    "event": "Revenue $271.9M, 398 employees"
+   }
+  ],
+  "steal_checklist": [
+   "Design the product around a recurring prescription or replenishment cycle so revenue renews on its own.",
+   "Push customers toward longer-cadence, higher-value plans; it improved margin and AOV at the same time.",
+   "Add adjacent categories on the same customer relationship instead of acquiring a new audience each time.",
+   "In 2020 Hims cut marketing spend 21% in the nine months to Sep 2020 while AOV rose 97%; track order value and order count separately.",
+   "Track AOV and net orders separately so you can see what drives revenue."
+  ],
+  "mistakes_or_risks": [
+   "Net Orders fell 12% year over year in the nine months to Sep 2020 while AOV rose 97% to $59 (higher-value customers, longer plans, fewer discounts), so part of the growth came from order value, not order volume.",
+   "Heavy losses: net loss of $75M in 2018 and $72M in 2019 (S-1); the 10x came with deep unprofitability.",
+   "Regulated telehealth model is hard to copy for non-health brands."
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Hims & Hers Health, Inc. Form S-1",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1773751/000119312521030981/d95702ds1.htm",
+    "date": "2021-02-05",
+    "supports": "FY2018 revenue $26,679K; FY2019 $82,558K; net loss ~$75M (2018), ~$72M (2019); AOV $59 vs $30; 41 employees at Dec 2018, 158 at Sep 2020; Net Orders -12%; $52.0M preferred",
+    "verified_quote": "Revenue $ 107,291 $ 57,789 $ 82,558 $ 26,679 | AOV ... was $59 in the nine months ended September 30, 2020 compared to $30 | from 41 employees as of December 31, 2018 to 158 employees as of September 30, 2020 | decrease in Net Orders of 12% year-over-year | raised $52.0 million through sales of Preferred Stock"
+   },
+   {
+    "title": "Hims & Hers Health, Inc. Form 10-K FY2021",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375122000039/hims-20211231.htm",
+    "date": "2022-02-24",
+    "supports": "Revenue $271.9M (2021), $148.8M (2020); cost of revenue $67,384K; 398 full-time employees",
+    "verified_quote": "grew from $82.6 million for 2019, to $148.8 million for 2020, to $271.9 million for 2021 | Cost of revenue was $67.4 million for the year ended December 31, 2021 | 398 full-time employees"
+   }
+  ],
+  "confidence": "high",
+  "multiple": 10.2,
+  "status": "published",
+  "vertical_raw": "supplements-wellness",
+  "notes_verification": "Dropped TickerGate/ADVFN aggregators (unreachable, not primary). Gross margin 75.2% = (271.9-67.4)/271.9; 2018 margin 29% = 7,803/26,679."
+ },
+ {
+  "slug": "hydro-flask",
+  "brand": "Hydro Flask",
+  "url": "https://www.hydroflask.com",
+  "vertical": "Outdoor & sports",
+  "business_model": "Retail-first (wholesale and specialty retail), with DTC secondary",
+  "one_liner": "Bend, Oregon insulated-bottle brand that grew sales from about $2M in 2011 to $35.6M in 2014, then sold to Helen of Troy for $210M.",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 2000000,
+   "period": "CY2011",
+   "note": "Inc. reports sales grew 'to $35.6 million from $2 million' since 2011 (figure rounded). The Inc. 5000 growth rate (1,487.1%) implies a 2011 base of about $2.24M. Company-reported to Inc. 5000, not audited.",
+   "value": 2000000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 35600000,
+   "period": "CY2014",
+   "note": "$35.6M per Inc. (2015 Inc. 5000 compares 2011 to 2014). Multiple is about 15.9x using Inc. 5000 growth rate, or 17.8x using the rounded $2M. Company-reported; later corroborated by $54M CY2015 revenue in Helen of Troy's SEC filing.",
+   "value": 35600000,
+   "currency": "USD"
+  },
+  "window_months": 36,
+  "levers": [
+   "Started at local markets and fairs, then moved into premium specialty retail distribution with carefully chosen retail partners",
+   "Brand and product reset from 2012: fashion-led color palette, refined logo and powder coat, 'save the world from lukewarm' mission",
+   "Product line grew beyond bottles (the brand's growler line is cited in company material)",
+   "Early European expansion by 2015"
+  ],
+  "channels": [
+   "Specialty outdoor retail / wholesale",
+   "Local markets and fairs (early)",
+   "E-commerce",
+   "Europe distribution (2015)"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": null,
+   "funding": "Founders sold to an investor group in 2012; investors then sold the company to Helen of Troy for about $210M in cash (completed 18 Mar 2016).",
+   "team_size": "Grew from 7 to 50 employees between 2011 and 2015 (Inc.).",
+   "other": "Calendar 2015 revenue about $54M (Helen of Troy SEC filing). Inc. 5000 2015 rank #313. A lead-containing sealing step in manufacturing was removed in 2013 at a cost of about $1M extra production cost plus $2-3M lost sales (Inc.)."
+  },
+  "timeline": [
+   {
+    "date": "2009",
+    "event": "First pink insulated bottles sold from a pickup truck at the Deschutes County Fair and local markets."
+   },
+   {
+    "date": "2011",
+    "event": "Sales about $2M."
+   },
+   {
+    "date": "2012",
+    "event": "Investors buy out founders; Scott Allan joins and drives a brand and culture reset."
+   },
+   {
+    "date": "2013",
+    "event": "Lead removed from the production process with a proprietary sealant; 120,000 bottles pulled and tested after a factory problem."
+   },
+   {
+    "date": "2014",
+    "event": "Sales reach about $35.6M."
+   },
+   {
+    "date": "2015-08",
+    "event": "Named to the Inc. 5000 (#313) with 1,487.1% three-year revenue growth; expands into Europe."
+   },
+   {
+    "date": "2016-03",
+    "event": "Helen of Troy completes a roughly $210M acquisition; CY2015 revenue about $54M."
+   }
+  ],
+  "steal_checklist": [
+   "Reposition a commodity hard good as a lifestyle accessory by borrowing apparel-style colors, finish and branding.",
+   "Decide which retailers fit the brand before scaling distribution; the company asked 'Which retailers aren't a good fit?' and entered premium channels with selected partners (company narrative).",
+   "Write a one-line mission that filters hiring, distribution and product decisions.",
+   "Fix quality or safety issues even at a large short-term cost: removing lead from the process and re-testing 120,000 bottles cost about $1M in extra production costs and $2-3M in lost sales, with products out of stock for months (CEO to Inc.)."
+  ],
+  "mistakes_or_risks": [
+   "The 2013 manufacturing issue cost millions in sales and left products out of stock for months.",
+   "The 2011 base (about $2M) is small and company-reported (CEO to Inc. and AP; Inc. 5000 growth of 1,487.1% implies about $2.24M, which gives about 16x instead of 17.8x). A founder's recollection of more than $12M in sales before the 2012 sale is not consistent with the 2011 figure and is not used here."
+  ],
+  "evidence_level": "Reported",
+  "sources": [
+   {
+    "title": "How a $35 Million Water Bottle Company Overcame a Toxic Mistake",
+    "publisher": "Inc.",
+    "url": "https://www.inc.com/alix-stuart/2015-inc5000-how-this-company-overcame-a-toxic-disaster.html",
+    "date": "2015-10-14",
+    "supports": "Sales grew to $35.6M from $2M since 2011; jobs from 7 to 50; Inc. 5000 #313; 2013 lead removal cost."
+   },
+   {
+    "title": "Hydro Flask Named to Inc. 500 List of Fastest-Growing Private Companies",
+    "publisher": "Brewbound (company press release)",
+    "url": "https://www.brewbound.com/news/hydro-flask-named-to-inc-500-list-of-fastest-growing-private-companies",
+    "date": "2015-08-24",
+    "supports": "1,487.1% three-year revenue growth; Inc. 5000 methodology compares 2011 to 2014; Europe expansion."
+   },
+   {
+    "title": "Hydro Flask founder says he's 'elated' about $210M sale",
+    "publisher": "The Bulletin (Bend)",
+    "url": "https://bendbulletin.com/2016/03/05/hydro-flask-founder-says-hes-elated-about-210m-sale/",
+    "date": "2016-03-05",
+    "supports": "$54M annual sales at sale; $210M price; early sales at local markets; over $12M annual sales claimed by the founder before the 2012 sale."
+   },
+   {
+    "title": "SEC filing note 21 (Helen of Troy 10-K, subsequent event)",
+    "publisher": "U.S. SEC (EDGAR)",
+    "url": "https://www.sec.gov/Archives/edgar/data/916789/000155837016005055/R29.htm",
+    "date": "2016-03-18",
+    "supports": "Acquisition for about $210M; Hydro Flask calendar 2015 revenue about $54M."
+   },
+   {
+    "title": "The Birth of a Brand",
+    "publisher": "Oregon Business (paid brand story)",
+    "url": "https://oregonbusiness.com/18713-the-birth-of-a-brand/",
+    "date": "2019-03-29",
+    "supports": "Brand reset, color and logo changes, premium distribution; sales passed $2M within two years. Paid content, treat as company narrative."
+   },
+   {
+    "title": "Insider Q&A with Hydro Flask CEO",
+    "publisher": "AP News",
+    "url": "https://apnews.com/general-news-0e1ca0aacf2f4a6f80c69c1ea3aef3e1",
+    "date": "2017-02-19",
+    "supports": "'We hit $2 million in revenue in 2011'"
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 17.8,
+  "status": "published",
+  "vertical_raw": "Apparel, accessories & lifestyle gear (insulated drinkware) - substitute candidate"
+ },
+ {
+  "slug": "liquid-death",
+  "brand": "Liquid Death",
+  "url": "https://liquiddeath.com",
+  "vertical": "Food & beverage",
+  "business_model": "hybrid",
+  "one_liner": "Canned mountain water with a heavy-metal brand that went from a DTC-only launch to tens of thousands of stores, growing sales from about $3M to about $45M in two years.",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 2800000,
+   "period": "FY2019",
+   "note": "Company-reported total sales for 2019 ($2.8M per CNBC; TechCrunch rounds to $3M). Unaudited; merchandise inclusion not stated.",
+   "value": 2800000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 45000000,
+   "period": "FY2021",
+   "note": "Company-reported 'nearly $45M' total revenue incl. ~$3M merch (TechCrunch, Modern Retail, CNBC). Unaudited; CEO statement.",
+   "value": 45000000,
+   "currency": "USD"
+  },
+  "window_months": 24,
+  "levers": [
+   "DTC-first launch via own website (Jan 2019) before retail",
+   "Humor-led, shareable social content on Facebook and Instagram",
+   "Merchandise as a second revenue line (about $3M in 2021; over half of website water buyers added merch)",
+   "Retail expansion: Whole Foods (2020), 7-Eleven trial then rollout, Publix and Sprouts (late 2021)",
+   "Amazon starts buying wholesale (CEO says the brand recently passed Amazon's threshold, Jan 2022)",
+   "Brand partnerships and funding-backed marketing (Live Nation investor)"
+  ],
+  "channels": [
+   "DTC website",
+   "Instagram",
+   "Facebook",
+   "Grocery retail",
+   "Convenience (7-Eleven)",
+   "Amazon",
+   "Merch / Urban Outfitters"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": null,
+   "funding": "Seed $1.6M (Jan 2019, CNBC); $75M Series C Jan 2022 at reported $525M valuation, $125M total raised to that date (TechCrunch); $70M at $700M valuation Oct 2022 (Wikipedia)",
+   "team_size": null,
+   "other": "Distribution at about 29,000 US locations by Jan 2022 but only about 9% ACV vs 90% for Fiji (TechCrunch). 2019 figure differs slightly by source ($2.8M CNBC vs $3M TechCrunch); the $2.8M value is used (conservative: multiple 16.1x vs 15x)."
+  },
+  "timeline": [
+   {
+    "date": "2019-01",
+    "event": "Sells first cans through own website; $1.6M seed round"
+   },
+   {
+    "date": "2020-02",
+    "event": "Enters Whole Foods stores"
+   },
+   {
+    "date": "2020-08",
+    "event": "Trial in 200 7-Eleven stores in Los Angeles and San Diego"
+   },
+   {
+    "date": "2021-11",
+    "event": "Urban Outfitters starts selling Liquid Death merchandise"
+   },
+   {
+    "date": "2021-12",
+    "event": "Adds Publix and Sprouts; closes 2021 at nearly $45M revenue"
+   },
+   {
+    "date": "2022-01",
+    "event": "Raises $75M Series C; flavored sparkling line announced; Amazon begins buying wholesale"
+   },
+   {
+    "date": "2022-10",
+    "event": "Raises about $70M at $700M valuation"
+   }
+  ],
+  "steal_checklist": [
+   "Launch DTC first to prove brand pull and capture margin, then use that proof to win retail buyers.",
+   "Treat the brand as entertainment: a two-minute, $1,500 video plus a few thousand dollars of paid media reached 3M views and drew buyer interest before the product existed.",
+   "Add a merch line that fans actually want; it widens revenue and acts as advertising.",
+   "Sequence retail: one flagship natural/grocery chain, then a convenience trial, then broad rollout.",
+   "Test demand cheaply with a concept video before raising; Liquid Death raised its $1.6M seed after the test and launched online the same month."
+  ],
+  "mistakes_or_risks": [
+   "Low ACV (about 9% vs about 90% for Fiji, per TechCrunch's comparison) at end of 2021 suggests distribution depth lagged shelf count.",
+   "All headline numbers are company statements, not audited filings."
+  ],
+  "evidence_level": "Reported",
+  "sources": [
+   {
+    "title": "Liquid Death lands $75 million more in funding, including to roll out flavored water",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2022/01/03/liquid-death-lands-75-million-more-in-funding-including-to-roll-out-flavored-water/",
+    "date": "2022-01-03",
+    "supports": "Nearly $45M revenue in 2021 up from $3M in 2019; $75M Series C, $125M total raised, 29,000 locations"
+   },
+   {
+    "title": "How Liquid Death's 40-year-old founder turned the 'dumbest name' and a Facebook post into a $700 million water brand",
+    "publisher": "CNBC (via NBC DFW)",
+    "url": "https://www.nbcdfw.com/news/business/money-report/how-liquid-deaths-40-year-old-founder-turned-the-dumbest-name-and-a-facebook-post-into-a-700-million-water-brand/3134681/?amp=1",
+    "date": "2022-11-26",
+    "supports": "2019 sales $2.8M, 2020 about $10M, 2021 $45M; seed funding; DTC-to-retail channel sequence"
+   },
+   {
+    "title": "Cult following: how Liquid Death sold $3M worth of merch last year",
+    "publisher": "Modern Retail",
+    "url": "https://www.modernretail.co/startups/cult-following-how-liquid-death-sold-3m-worth-of-merch-last-year/",
+    "date": "2022-01-24",
+    "supports": "Nearly $45M sales in 2021 incl. $3M merch; DTC-only launch in 2019; merch attach rate"
+   },
+   {
+    "title": "Liquid Death",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Liquid_Death",
+    "date": "2026-11-22",
+    "supports": "Funding rounds and distribution timeline (secondary)"
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 16.1,
+  "status": "published",
+  "vertical_raw": "food & beverage"
+ },
+ {
+  "slug": "mamaearth-honasa",
+  "brand": "Mamaearth (Honasa Consumer)",
+  "url": "https://mamaearth.in",
+  "vertical": "Beauty & personal care",
+  "business_model": "Hybrid (D2C website plus marketplaces and offline; about 70% online)",
+  "one_liner": "Indian toxin-free personal care brand whose operating revenue went from Rs 16.8 crore (FY19) to Rs 461 crore (FY21).",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": null,
+   "period": "FY2019 (year ended 31 Mar 2019)",
+   "note": "INR about 16.8 crore (Rs 16.8 crore operating revenue / sale of products), MCA filings via Entrackr and Inc42; currency INR not USD",
+   "value": 168000000,
+   "currency": "INR"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": null,
+   "period": "FY2021 (year ended 31 Mar 2021)",
+   "note": "INR about 461 crore operating revenue (Entrackr, MCA filings); Inc42 gives Rs 459.9 crore; about 27x",
+   "value": 4610000000,
+   "currency": "INR"
+  },
+  "window_months": 24,
+  "levers": [
+   "Influencer and social-media marketing as primary growth driver (A&P Rs 8.7 crore to Rs 192 crore)",
+   "Sells online (about 70% of sales per Inc42) alongside growing offline channels",
+   "Ingredient-led, toxin-free positioning across a broad range of products",
+   "Repeat customers and later offline expansion",
+   "Early investor-backed cash for performance marketing"
+  ],
+  "channels": [
+   "Instagram/YouTube influencers",
+   "Own website",
+   "E-commerce marketplaces",
+   "Offline (later)"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": null,
+   "funding": "Sequoia India-led rounds; over $23m by FY20 per Inc42; unicorn round Dec 2021 at $1.2bn",
+   "team_size": null,
+   "other": "FY20 revenue about Rs 110 crore; FY21 post-tax profit Rs 24.6 crore (standalone, Entrackr); about 70% online and 30% offline in FY22 per CEO; FY22 revenue Rs 931.7 crore. Basis is Honasa Consumer Pvt Ltd standalone MCA filings, press-reported"
+  },
+  "timeline": [
+   {
+    "date": "FY2019",
+    "event": "Operating revenue Rs 16.8 crore"
+   },
+   {
+    "date": "FY2020",
+    "event": "Operating revenue of about Rs 110 crore, 6.5x"
+   },
+   {
+    "date": "FY2021",
+    "event": "Operating revenue Rs 461 crore, first profit Rs 24.6 crore"
+   },
+   {
+    "date": "2021-12",
+    "event": "Becomes unicorn"
+   },
+   {
+    "date": "FY2022",
+    "event": "Revenue Rs 931.7 crore"
+   }
+  ],
+  "steal_checklist": [
+   "Make creator and influencer content the main acquisition engine and scale spend in step with revenue",
+   "Sell an ingredient-led hero story across many small-ticket SKUs to widen the repeat base",
+   "Start on D2C and marketplaces, then layer offline once online demand is proven",
+   "Track advertising as a share of total cost (about 44% in FY21) as the scaling dial",
+   "Hit EBITDA breakeven early enough to raise on strength"
+  ],
+  "mistakes_or_risks": [
+   "Figures are press-reported from MCA filings; outlets differ slightly (Rs 461 crore at Entrackr, Rs 459.9 crore at Inc42), so the multiple is approximate (27x).",
+   "Marketing-heavy cost structure; EBITDA was negative in FY20"
+  ],
+  "evidence_level": "Reported",
+  "sources": [
+   {
+    "title": "How Mamaearth used influencers to scale its income 6.5X to Rs 110 Cr in FY20",
+    "publisher": "Entrackr",
+    "url": "https://entrackr.com/2021/01/how-mamaearth-used-influencers-to-scale-its-income-6-5x-to-rs-110-cr-in-fy20/",
+    "date": "2021-01-29",
+    "supports": "FY19 operating revenue Rs 16.8 crore; FY20 about Rs 110 crore; ad spend and channels"
+   },
+   {
+    "title": "Mamaearth's revenue jumps 4X to Rs 461 Cr in FY21, turns profitable",
+    "publisher": "Entrackr",
+    "url": "https://entrackr.com/2022/01/mamaearths-revenue-jumps-4x-to-rs-461-cr-in-fy21-turns-profitable/",
+    "date": "2022-01-08",
+    "supports": "FY21 operating revenue Rs 461 crore from MCA filings; FY21 profit Rs 24.6 crore; ad spend Rs 192 crore"
+   },
+   {
+    "title": "[What The Financials] Mamaearth Revenue Surges 6X In FY20 With Booming Sales",
+    "publisher": "Inc42",
+    "url": "https://inc42.com/buzz/what-the-financials-mamaearth-revenue-surges-6x-in-fy20-with-booming-sales",
+    "date": "2021",
+    "supports": "FY19 sales of products Rs 16.8 crore"
+   },
+   {
+    "title": "Mamaearth turns profitable in FY22, revenue inches closer to Rs 1,000 Cr",
+    "publisher": "Inc42",
+    "url": "https://inc42.com/?p=365767",
+    "date": "2022",
+    "supports": "FY21 revenue from operations Rs 459.9 crore; about 70% online sales; unicorn round"
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 27.4,
+  "status": "published",
+  "vertical_raw": "Beauty / personal care (India)"
+ },
+ {
+  "slug": "nutrisystem",
+  "brand": "Nutrisystem",
+  "url": "https://www.nutrisystem.com",
+  "vertical": "Food & beverage",
+  "business_model": "DTC (internet/phone, 93% of 2006 revenue) with small QVC channel",
+  "one_liner": "Web-first diet-meal brand that turned TV-led direct response into 25x revenue growth between FY2003 and FY2006.",
+  "start_metric": {
+   "type": "net revenue",
+   "value_usd": 22575000,
+   "period": "FY2003 (year ended Dec 31, 2003)",
+   "note": "Selected financial data in FY2006 10-K: $22,575K; FundingUniverse independently lists 2003 sales of $22.57M",
+   "value": 22575000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "net revenue",
+   "value_usd": 568209000,
+   "period": "FY2006 (year ended Dec 31, 2006)",
+   "note": "$568,209K per FY2006 10-K selected data. Wharton Knowledge (May 2006) independently supports the trajectory: Q1 2006 revenue $146.8M and FY2006 guidance of $490-510M. No non-SEC article with the exact FY2006 total was found, so the exact end figure rests on the primary filing.",
+   "value": 568209000,
+   "currency": "USD"
+  },
+  "window_months": 36,
+  "levers": [
+   "Direct-response media scaled from 2004: TV and radio testing in 2004, then print and infomercials (Wharton, 10-K marketing spend $3.5M in 2003 to $118.5M in 2006)",
+   "Marketing spend scaled from $3.5M (2003) to $118.5M (2006), funded by rising gross margin",
+   "Direct internet/phone channel as main sales route (93% of 2006 revenue)",
+   "Men's program launched Jan 2006 (24% of 2006 new customers, 31% in Q4)",
+   "Reactivation of lapsed customers ($37.8M revenue in 2006)",
+   "3.5% direct-channel price increase in 2006"
+  ],
+  "channels": [
+   "TV",
+   "Radio",
+   "Print",
+   "Infomercial",
+   "Website/phone direct",
+   "QVC"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": "52.2 (2006; 34.1 calculated for 2003)",
+   "funding": "Dec 2002: HJM Holdings and NewSpring Ventures bought 58.4% of company; no large VC rounds reported in sources",
+   "team_size": null,
+   "other": "Marketing expense $118.5M in 2006; media spend $111.3M in 2006; net income $85.1M in 2006 vs $21.0M in 2005; QVC share fell from 11% (2004) to 5% (2006)"
+  },
+  "timeline": [
+   {
+    "date": "1999",
+    "event": "Company moves to an internet-based model and launches website"
+   },
+   {
+    "date": "2002-12",
+    "event": "HJM Holdings and NewSpring Ventures acquire 58.4% of the company"
+   },
+   {
+    "date": "2003",
+    "event": "Marketing spend $3.5M in 2003 (10-K); revenue $22.6M"
+   },
+   {
+    "date": "2004-12",
+    "event": "Acquires Slim and Tone fitness franchisor; 2004 revenue $38.0M"
+   },
+   {
+    "date": "2005-06",
+    "event": "Leaves American Stock Exchange for NASDAQ; FY2005 revenue $212.5M"
+   },
+   {
+    "date": "2006-01",
+    "event": "Men's program launched"
+   },
+   {
+    "date": "2006-12",
+    "event": "FY2006 revenue $568.2M, net income $85.1M"
+   }
+  ],
+  "steal_checklist": [
+   "Test a cheap direct-response channel first, then reinvest a rising gross margin into media as long as new-customer payback holds",
+   "Keep a direct (own-site and phone) channel as the profit centre and treat marketplace/shopping channels as a small side lane",
+   "Open a second customer segment (here men) with its own creative once the core audience is saturated",
+   "Run a win-back programme: reactivated customers were a meaningful slice of 2006 revenue",
+   "Raise price modestly in the direct channel while demand is strong"
+  ],
+  "mistakes_or_risks": [
+   "Growth rested on heavy paid media spend (about 20% of revenue), so it is sensitive to ad-cost inflation",
+   "FY2003 base ($22.6M) was below FY2002 ($27.6M), so the 25x is measured from a trough; a faddish diet category limits durability."
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Nutri/System Inc. Form 10-K for fiscal 2006",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001096376/000119312507041207/d10k.htm",
+    "date": "2007-02-27",
+    "supports": "Revenue 2002-2006 ($22,575K in 2003; $568,209K in 2006), gross margin, marketing, channel mix, men's program"
+   },
+   {
+    "title": "After a Few Unprofitable Binges, NutriSystem Is Refocused and Ready to Expand",
+    "publisher": "Knowledge at Wharton",
+    "url": "https://knowledge.wharton.upenn.edu/article/after-a-few-unprofitable-binges-nutrisystem-is-refocused-and-ready-to-expand/",
+    "date": "2006-05-23",
+    "supports": "2004 revenue just under $38M, Q1 2006 revenue $146.8M, FY2006 guidance $490-510M, TV/radio testing from 2004"
+   },
+   {
+    "title": "NutriSystem, Inc. History",
+    "publisher": "FundingUniverse",
+    "url": "https://www.fundinguniverse.com/company-histories/nutrisystem-inc-history/",
+    "date": "n.d.",
+    "supports": "2003 sales $22.57M; 2002 ownership change; website and QVC history"
+   },
+   {
+    "title": "Its sales up sharply, NutriSystem sets sights on male dieters",
+    "publisher": "Associated Press via NewsOn6",
+    "url": "https://www.newson6.com/story/5e368c072f69d76f620a3337/its-sales-up-sharply-nutrisystem-sets-sights-on-male-dieters",
+    "date": "2006-01-30",
+    "supports": "2005 sales expected above $200M, up more than 400% from 2004; men-targeted campaign"
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 25.2,
+  "status": "published",
+  "vertical_raw": "Weight-loss meal delivery (consumer food)"
+ },
+ {
+  "slug": "obvi",
+  "brand": "Obvi",
+  "url": "https://myobvi.com",
+  "vertical": "Supplements & wellness",
+  "business_model": "DTC-first (Meta ads, Shopify), later Amazon and retail",
+  "one_liner": "Bootstrapped flavored-collagen brand that grew from about $250K in 2019 to at least $12.2M in 2021 (founder interview says about $18M).",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 250000,
+   "period": "CY2019 (launched 2019-06-01)",
+   "note": "Founder interview (1800DTC) gives $250K (2019) and $18M (2021); Conscious Commerce lists $178K and $12.2M. Lowest-start/lowest-end combination in sources is $12.2M / $250K = 48.8x, still above 10x.",
+   "value": 250000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 12200000,
+   "period": "CY2021",
+   "note": "Founder interview (1800DTC) gives $250K (2019) and $18M (2021); Conscious Commerce lists $178K and $12.2M. Lowest-start/lowest-end combination in sources is $12.2M / $250K = 48.8x, still above 10x.",
+   "value": 12200000,
+   "currency": "USD"
+  },
+  "window_months": 24,
+  "levers": [
+   "Paid social, mainly Facebook/Meta ads, as the scalable acquisition channel",
+   "Creator and customer-generated content, with micro and nano influencers (Conscious Commerce); paid Facebook ads were the main acquisition channel (1800DTC)",
+   "New flavor launched roughly monthly, ideas sourced from the community",
+   "Facebook community of 45,000+ members",
+   "Email and SMS (Klaviyo, Postscript) and a mobile app",
+   "Brand collaborations (Entenmann's, Aug 2021) and retail starting with GNC"
+  ],
+  "channels": [
+   "Meta ads",
+   "TikTok (later)",
+   "micro/nano influencers",
+   "email",
+   "SMS",
+   "app",
+   "Amazon",
+   "retail (GNC, Vitamin Shoppe)"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": null,
+   "funding": "Bootstrapped; about $10K pooled by three founders (Medium, 1800DTC)",
+   "team_size": "9 employees as of Jan 2022 (1800DTC)",
+   "other": "Entenmann's collab powder retailed at $44.99 (Just Food). Sources disagree on 2019-2021 figures: 1800DTC says $250K/$5M/$18M; Conscious Commerce says $178K/$1.2M/$5.1M and $12.2M for 2021. Even the conservative pairing ($250K to $12.2M) is about 49x."
+  },
+  "timeline": [
+   {
+    "date": "2019-06-01",
+    "event": "Obvi launches"
+   },
+   {
+    "date": "2019",
+    "event": "About $250K revenue"
+   },
+   {
+    "date": "2020",
+    "event": "Revenue reported between $1.2M (Conscious Commerce) and about $5M (founder interview)"
+   },
+   {
+    "date": "2021-08",
+    "event": "Entenmann's x Obvi collab; company says $12M+ sales in first 24 months"
+   },
+   {
+    "date": "2021",
+    "event": "Revenue reported between $12.2M (Conscious Commerce) and about $18M (founder interview)"
+   },
+   {
+    "date": "2022-01",
+    "event": "1800DTC interview: 9 employees, still bootstrapped"
+   },
+   {
+    "date": "2023",
+    "event": "Over $40M revenue reported (Big Blue, Conscious Commerce)"
+   }
+  ],
+  "steal_checklist": [
+   "Start with one underserved angle (flavor and fun in a bland category) and build the brand around it.",
+   "Use creator and customer-generated content, with micro and nano influencers, as ad creative.",
+   "Build an owned community early and mine it for the next product.",
+   "Ship a new flavor on a steady cadence to give email and ads fresh hooks.",
+   "Keep outside capital out until unit economics are proven; reinvest retail profit into DTC."
+  ],
+  "mistakes_or_risks": [
+   "Public numbers for 2019-2021 conflict across publishers; treat the exact multiple as approximate.",
+   "Heavy dependence on Meta ads exposes the brand to CPM and policy swings.",
+   "All revenue figures are company-reported, not audited."
+  ],
+  "evidence_level": "Reported",
+  "sources": [
+   {
+    "title": "Under The Hood: Ash from Obvi",
+    "publisher": "1800DTC",
+    "url": "https://1800dtc.com/reads/under-the-hood-ash-from-obvi",
+    "date": "2022-01-14",
+    "supports": "Backs $250K (2019), $5M (2020), $18M (2021), bootstrapped, 9 employees, channels and levers"
+   },
+   {
+    "title": "Issue No. 28: Obvi",
+    "publisher": "Conscious Commerce (Kunle Campbell)",
+    "url": "https://newsletter.consciouscommerceco.com/p/issue-no-28-obvi",
+    "date": "2024-12-06",
+    "supports": "Independently supports >=10x: lists $178K (2019) and $12.2M (2021); $10K founder capital; community and retail"
+   },
+   {
+    "title": "Ronak Shah of Obvi: Five Things You Need To Create A Highly Successful Startup",
+    "publisher": "Authority Magazine (Medium)",
+    "url": "https://medium.com/authority-magazine/ronak-shah-of-obvi-five-things-you-need-to-create-a-highly-successful-startup-1f18dfba8ca2",
+    "date": "2021-05-27",
+    "supports": "Backs June 1 2019 launch and 8-figure sales within 24 months"
+   },
+   {
+    "title": "Grupo Bimbo teams up with Obvi on cookie-flavoured collagen",
+    "publisher": "Just Food",
+    "url": "https://just-food.com/news/grupo-bimbo-teams-up-with-obvi-on-cookie-flavoured-collagen",
+    "date": "2021-08-10",
+    "supports": "Backs $12M+ sales within two years and $44.99 price"
+   },
+   {
+    "title": "How Obvi Achieved $40M Revenue in Just 5 Years",
+    "publisher": "Big Blue",
+    "url": "https://www.bigblue.co/blog/how-obvi-achieved-40m-revenue-in-just-5-years",
+    "date": "2024-03-28",
+    "supports": "Backs >$40M in 2023, 70/30 DTC/retail split, Meta/TikTok spend"
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 48.8,
+  "status": "published",
+  "vertical_raw": "supplements-wellness"
+ },
+ {
+  "slug": "overstock",
+  "brand": "Overstock.com",
+  "url": "https://www.overstock.com",
+  "vertical": "Online retail & marketplaces",
+  "business_model": "Online retailer (direct sales plus commission sellers and B2B)",
+  "one_liner": "Closeout e-tailer that went from $1.8M of revenue in its 1999 launch year to $91.8M in 2002 and went public in May 2002.",
+  "start_metric": {
+   "type": "total revenue",
+   "value_usd": 1835000,
+   "period": "FY1999 (year ended Dec 31, 1999)",
+   "note": "Launch year; first website sales in March 1999. 10-K shows $1,835K; Encyclopedia.com cites $1.8M but labels it gross merchandise sales.",
+   "value": 1835000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "total revenue",
+   "value_usd": 91784000,
+   "period": "FY2002 (year ended Dec 31, 2002)",
+   "note": "FY2002 10-K: $91,784K; Encyclopedia.com cites $91.7M",
+   "value": 91784000,
+   "currency": "USD"
+  },
+  "window_months": 36,
+  "levers": [
+   "Buying distressed dot-com and closeout inventory at steep discounts",
+   "Commission/fulfilment-partner programme with about 150 third-party sellers",
+   "B2B sales team grown from 5 to 18 in 2002",
+   "Supply agreement with Safeway (15.9% of 2002 revenue)",
+   "Product range expansion from under 100 products (1999) to 5,000+ non-media products and 100,000+ media products",
+   "Online marketing campaigns to attract customers"
+  ],
+  "channels": [
+   "Website direct",
+   "Online marketing",
+   "B2B sales",
+   "Commission partners"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": "20.0 (2002, calculated from gross profit $18,343K); negative in 1999 and 2000",
+   "funding": "Spring 1999: CEO Patrick Byrne invested $7M for 60%; IPO May 2002 with about $26.1M net proceeds; Feb 2003 follow-on net about $24.1M",
+   "team_size": "194 full-time employees at end of 2002",
+   "other": "Revenue path: 1999 $1.8M, 2000 $25.5M, 2001 $40.0M, 2002 $91.8M; Safeway 15.9% of 2002 revenue; 1999 was a partial launch year, which inflates the multiple"
+  },
+  "timeline": [
+   {
+    "date": "1997-05",
+    "event": "Company organised as Discounts Direct"
+   },
+   {
+    "date": "1998-12",
+    "event": "Reorganised as a C corporation (10-K)"
+   },
+   {
+    "date": "1999-03",
+    "event": "First website for customer purchases launched"
+   },
+   {
+    "date": "2000-11",
+    "event": "Acquires Gear.com"
+   },
+   {
+    "date": "2002-05",
+    "event": "IPO; shares trade on Nasdaq from May 30, 2002"
+   },
+   {
+    "date": "2003-02",
+    "event": "Follow-on offering"
+   }
+  ],
+  "steal_checklist": [
+   "Turn a supply-side glut (liquidating retailers) into a low-cost product base and a price advantage",
+   "Add a commission/partner model to widen catalogue without owning all inventory",
+   "Build a small B2B arm to move bulk and residual stock",
+   "Anchor volume with a single large customer contract but watch concentration"
+  ],
+  "mistakes_or_risks": [
+   "Gross margin was negative in 1999-2000; FY1999 is a partial launch year (first sales March 1999) on a tiny base, so the multiple is inflated by the starting point.",
+   "Customer concentration (Safeway at 15.9% of 2002 revenue)",
+   "Thin margins (about 20%) left little room for error"
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Overstock.com Form 10-K for fiscal 2002",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1130713/000104746903006454/a2104052z10-k.htm",
+    "date": "2003-03",
+    "supports": "Revenue 1999-2002, gross profit, employees, B2B team, Safeway, IPO dates"
+   },
+   {
+    "title": "Overstock.com Inc. (International Directory of Company Histories)",
+    "publisher": "Encyclopedia.com",
+    "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/overstockcom-inc",
+    "date": "n.d.",
+    "supports": "1999 about $1.8M, 2000 $25.5M, 2002 $91.7M; Byrne's $7M for 60%; liquidation of dot-com inventory"
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 50.0,
+  "status": "published",
+  "vertical_raw": "Online closeout retail (home goods, brand-name merchandise)"
+ },
+ {
+  "slug": "pop-mart",
+  "brand": "Pop Mart",
+  "url": "https://www.popmart.com",
+  "vertical": "Toys & collectibles",
+  "business_model": "Hybrid (own retail stores + roboshops + online, retail-first)",
+  "one_liner": "Chinese blind-box designer toy company whose revenue went from RMB 158m (2017) to RMB 1.68bn (2019) on own-IP characters such as Molly.",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": null,
+   "period": "FY2017",
+   "note": "RMB 158.074 million (currency RMB, not USD); Caixin converts to about US$22m",
+   "value": 158074000,
+   "currency": "CNY"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": null,
+   "period": "FY2019",
+   "note": "RMB 1,683.434 million (currency RMB); 10.65x",
+   "value": 1683434000,
+   "currency": "CNY"
+  },
+  "window_months": 24,
+  "levers": [
+   "Blind-box format driving repeat collecting and trading",
+   "Shift from reselling third-party toys to own IP (own-IP share of sales 29% to 82.1%)",
+   "Roboshop vending machines plus retail stores",
+   "Online channels (Tmall, WeChat, Douyin) growing to about a third of sales",
+   "Hero IP concentration (Molly 27.1% of revenue, The Standard)"
+  ],
+  "channels": [
+   "Own retail stores",
+   "Roboshops (vending)",
+   "Tmall",
+   "WeChat",
+   "Douyin"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": 64.8,
+   "funding": "Eight pre-IPO rounds raised RMB 958m (Sequoia China among investors); HKEX IPO Dec 2020",
+   "team_size": null,
+   "other": "Gross margin 47.6% in 2017 to 64.8% in 2019; 114 stores and 825 roboshops at end of 2019; 2019 net profit RMB 451m per The Standard; 2018 revenue RMB 514.5m"
+  },
+  "timeline": [
+   {
+    "date": "2017",
+    "event": "Revenue RMB 158.1m; own-IP only 29% of sales; online 9.4% of sales"
+   },
+   {
+    "date": "2018",
+    "event": "Revenue RMB 514.5m"
+   },
+   {
+    "date": "2019",
+    "event": "Revenue RMB 1,683m; own IP 82.1% of sales; 114 stores and 825 roboshops"
+   },
+   {
+    "date": "2020-04",
+    "event": "Fundraise at about US$2.5bn valuation (Caixin)"
+   },
+   {
+    "date": "2020-06",
+    "event": "Files HK IPO prospectus"
+   },
+   {
+    "date": "2020-12",
+    "event": "Lists on HKEX"
+   }
+  ],
+  "steal_checklist": [
+   "Convert reseller revenue into owned IP; the margin gain (about 17 points) funds the next growth step",
+   "Use a mystery/collectible format to create repeat purchase and a secondary trading community",
+   "Pair cheap-to-operate physical touchpoints (vending kiosks) with a few flagship stores for reach",
+   "Build online share deliberately alongside offline so each channel feeds the other",
+   "Lead with one hero character but track concentration"
+  ],
+  "mistakes_or_risks": [
+   "Heavy reliance on one character (Molly) for roughly a quarter to a third of revenue",
+   "Physical network was exposed to COVID closures (88 stores and 279 roboshops paused in 2020)"
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Pop Mart 2020 Annual Report (five-year summary: revenue 158,074 / 514,511 / 1,683,434 / 2,513,471 RMB thousand for 2017-2020)",
+    "publisher": "HKEXnews / Pop Mart International Group",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0426/2021042601657.pdf",
+    "date": "2021-04-26",
+    "supports": "Primary filing: revenue 2017 RMB 158,074k and 2019 RMB 1,683,434k"
+   },
+   {
+    "title": "Toymaker Pop Mart finds riches in blind boxes",
+    "publisher": "Caixin Global",
+    "url": "https://www.caixinglobal.com/2020-06-02/toymaker-pop-mart-finds-riches-in-blind-boxes-101562179.html",
+    "date": "2020-06-02",
+    "supports": "Revenue 158m yuan 2017 to 1.68bn yuan 2019; gross margin 47.6% to 64.8%; own-IP share 29% to 82.1%"
+   },
+   {
+    "title": "Pop toy retailer in expanding market",
+    "publisher": "The Standard (HK)",
+    "url": "https://www.thestandard.com.hk/finance/article/21701/Pop-toy-retailer-in-expanding-market",
+    "date": "2020-06",
+    "supports": "Revenue 158.07m yuan 2017 and 1.68bn yuan 2019; 114 stores and 825 roboshops; RMB 958m pre-IPO funding"
+   }
+  ],
+  "confidence": "high",
+  "multiple": 10.6,
+  "status": "published",
+  "vertical_raw": "Designer toys / collectibles"
+ },
+ {
+  "slug": "quidsi-diapers-com",
+  "brand": "Quidsi (Diapers.com)",
+  "url": "https://en.wikipedia.org/wiki/Quidsi",
+  "vertical": "Online retail & marketplaces",
+  "business_model": "Online-first retailer (DTC, own automated warehouses)",
+  "one_liner": "Revenue rose from about $11M in 2006 to about $182M in 2009 (about 16.5x in 36 months) before Amazon bought the company for $545M.",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 11000000,
+   "period": "FY2006",
+   "note": "About $11M per NBC News",
+   "value": 11000000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 182000000,
+   "period": "FY2009",
+   "note": "$182M per CEO Marc Lore via TechCrunch; NBC says about $180M",
+   "value": 182000000,
+   "currency": "USD"
+  },
+  "window_months": 36,
+  "levers": [
+   "Diapers as loss-leader traffic driver with margin on other SKUs",
+   "Free shipping on orders of $50 or more; 74% of shipments went out overnight (2010)",
+   "In 2005, bought from a wholesale club (BJ's) because P&G would not supply a new business; P&G opened an account after about five months",
+   "Automated warehouses with robots and box-minimizing software",
+   "Exclusive e-commerce partnership with BabyCenter",
+   "Category expansion (clothes, car seats, strollers, toys in late 2008) and sister site Soap.com",
+   "Marketing spend scaled to about $15M in 2009 and planned $30M in 2010"
+  ],
+  "channels": [
+   "Direct web",
+   "Partnership (BabyCenter)",
+   "Paid marketing"
+  ],
+  "facts": {
+   "aov": "About $100 per order (TechCrunch, 2010)",
+   "gross_margin_pct": null,
+   "funding": "$78.5M raised since 2006, incl. $30M Series E Oct 2009 (NEA, Accel, Bessemer) and $20M debt Apr 2010",
+   "team_size": null,
+   "other": "2008 revenue $89M; break-even per Lore (2010); catalog 12,000 baby items growing to 60,000"
+  },
+  "timeline": [
+   {
+    "date": "2005",
+    "event": "Launch as 1800DIAPERS; about $2M first-year revenue"
+   },
+   {
+    "date": "2006",
+    "event": "Revenue about $11M"
+   },
+   {
+    "date": "2008",
+    "event": "Revenue $89M; late 2008 expands into clothes, car seats, strollers, toys"
+   },
+   {
+    "date": "2009-10",
+    "event": "$30M Series E"
+   },
+   {
+    "date": "2009",
+    "event": "Revenue $182M; Inc. ranked it #35 overall, #1 in Retail"
+   },
+   {
+    "date": "2010-04",
+    "event": "$20M debt from Pinnacle Ventures"
+   },
+   {
+    "date": "2010-11-08",
+    "event": "Amazon acquires Quidsi for $545M"
+   }
+  ],
+  "steal_checklist": [
+   "Pick a high-frequency consumable as the traffic magnet and monetize attach items.",
+   "Win a niche with logistics (fast, free shipping above a threshold) and expect a generalist to respond once the niche is proven.",
+   "If a brand blocks supply, source through legitimate wholesale channels.",
+   "Invest in warehouse automation once volume is proven to hold shipping cost down."
+  ],
+  "mistakes_or_risks": [
+   "Diapers were deliberately sold at no profit; in 2010 Amazon launched Amazon Mom and, per Wikipedia, sold diapers at steep losses before buying Quidsi.",
+   "Ultimately sold to the competitor; standalone sites shut in 2017."
+  ],
+  "evidence_level": "Reported",
+  "sources": [
+   {
+    "title": "Amazon's challenger is only in its diapers",
+    "publisher": "NBC News",
+    "url": "https://www.nbcnews.com/news/amp/wbna39633906",
+    "date": "2010",
+    "supports": "2006 revenue about $11M; 2009 about $180M; tactics, free shipping, Amazon response"
+   },
+   {
+    "title": "Diapers.com on its way to selling half a billion diapers, raises $20M debt round",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/?p=174136",
+    "date": "2010-04",
+    "supports": "2008 $89M, 2009 $182M; funding; AOV about $100; marketing spend"
+   },
+   {
+    "title": "Quidsi",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Quidsi",
+    "date": "accessed 2026-11-22",
+    "supports": "Inc. 2009 rank, Amazon $545M acquisition (2010-11-08), 2008 category expansion, 2017 dissolution"
+   },
+   {
+    "title": "E-Commerce Report (2006 revenue $11M, 2007 $36M, per Lore)",
+    "publisher": "The New York Times",
+    "url": "https://archive.nytimes.com/query.nytimes.com/gst/fullpage-9D0CE3DF153EF932A25751C0A96E9C8B63.html",
+    "date": "2008-02-11",
+    "supports": "2006 revenue $11M and 2007 revenue $36M per co-founder Marc Lore"
+   },
+   {
+    "title": "Forbes article, 2007-05-16",
+    "publisher": "Forbes",
+    "url": "https://forbes.com/2007/05/16/google-yahoo-zoomerang-ent-sales-cx_mc_0517marketing.html",
+    "date": "2007-05-16",
+    "supports": "Corroborates the 2006 revenue base"
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 16.5,
+  "status": "published",
+  "vertical_raw": "Online baby products"
+ },
+ {
+  "slug": "smiledirectclub",
+  "brand": "SmileDirectClub",
+  "url": "https://smiledirectclub.com",
+  "vertical": "Health devices",
+  "business_model": "DTC with retail SmileShops",
+  "one_liner": "At-home aligner brand whose revenue rose from $20.6M (2016) to $423.2M (2018), 20.5x in 24 months, before its 2019 IPO.",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 20600000,
+   "period": "FY2016",
+   "note": "Cited in S-1 risk factors and Fortune",
+   "value": 20600000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 423234000,
+   "period": "FY2018",
+   "note": "S-1: $423.234M",
+   "value": 423234000,
+   "currency": "USD"
+  },
+  "window_months": 24,
+  "levers": [
+   "Heavy paid marketing: marketing and selling expenses of $64.2M in 2017 and $213.1M in 2018 (S-1)",
+   "Physical SmileShops (first in 2016, 300+ by Aug 2019) plus CVS deal for up to 1,500 locations",
+   "In-house SmilePay financing used by about 70% of members",
+   "Insurer coverage (Aetna, UnitedHealth)"
+  ],
+  "channels": [
+   "Paid acquisition",
+   "Retail SmileShops",
+   "CVS stores",
+   "Insurance partnerships"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": 68.3,
+   "funding": "About $393M raised privately (Fortune, Aug 2019); last private valuation $3.2B",
+   "team_size": "About 4,100 full-time employees at 31 Mar 2019",
+   "other": "2017 revenue $146.0M; 2018 net loss $74.8M. Gross margin computed from S-1 gross profit $289.3M / revenue $423.2M"
+  },
+  "timeline": [
+   {
+    "date": "2014",
+    "event": "Founded by Jordan Katzman and Alex Fenkell"
+   },
+   {
+    "date": "2016",
+    "event": "Revenue $20.6M; first SmileShop opens"
+   },
+   {
+    "date": "2017",
+    "event": "Revenue $146.0M"
+   },
+   {
+    "date": "2018",
+    "event": "Revenue $423.2M"
+   },
+   {
+    "date": "2019-08-16",
+    "event": "S-1 made public"
+   },
+   {
+    "date": "2019-04",
+    "event": "CVS agreement announced (April 2019): about 300 SmileShops in CVS stores planned by end 2019, up to 1,500 under a five-year agreement"
+   }
+  ],
+  "steal_checklist": [
+   "Pair a low-friction online funnel with physical touchpoints that build trust",
+   "Offer in-house financing to lift conversion on a high-ticket product",
+   "Lock in distribution via a big-box partner",
+   "Spend aggressively on acquisition while unit economics (gross margin ~68%) allow it"
+  ],
+  "mistakes_or_risks": [
+   "The American Association of Orthodontists filed complaints with 36 state dental boards and attorneys general (LA Times, 2018)",
+   "Net losses rose with growth ($74.8M in 2018)",
+   "Regulatory and clinical-credibility exposure"
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "SmileDirectClub draft registration statement (S-1 DRS, confidentially submitted 2019-05-03)",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1775625/000141057819000241/filename1.htm",
+    "date": "2019",
+    "supports": "2016 revenue $20.6M, 2017 $145.954M, 2018 $423.234M; gross profit, employees, SmilePay share"
+   },
+   {
+    "title": "SmileDirectClub IPO filing",
+    "publisher": "Fortune",
+    "url": "https://fortune.com/2019/08/16/smiledirectclub-ipo-smile-direct-david-katzman/",
+    "date": "2019-08-16",
+    "supports": "Revenue 2016 $20.6M, 2017 $146M, 2018 $423.2M; $393M funding"
+   },
+   {
+    "title": "SmileDirectClub's IPO filing highlights promises, pitfalls for DTC health care",
+    "publisher": "Modern Retail",
+    "url": "https://www.modernretail.co/startups/smiledirectclubs-ipo-filing-highlights-promises-pitfalls-for-dtc-health-care-industry/",
+    "date": "2019-08-20",
+    "supports": "2017/2018 revenue; 2018 marketing spend ($213M); SmileShops; CVS deal (do not use its 2017 marketing figure, $81.9M)"
+   },
+   {
+    "title": "LA Times, 2018-09-21 (complaints against SmileDirectClub)",
+    "publisher": "Los Angeles Times",
+    "url": "https://latimes.com/business/la-fi-straighten-teeth-20180921-story.html",
+    "date": "2018-09-21",
+    "supports": "AAO complaints with 36 state dental boards and attorneys general"
+   }
+  ],
+  "confidence": "high",
+  "multiple": 20.5,
+  "status": "published",
+  "vertical_raw": "Direct-to-consumer clear aligners (health/personal care)"
+ },
+ {
+  "slug": "sow-good",
+  "brand": "Sow Good Inc.",
+  "url": "https://sowginc.com",
+  "vertical": "Food & beverage",
+  "business_model": "retail-first",
+  "one_liner": "Nasdaq-listed freeze-dried snack maker whose revenue went from about $0.4M in 2022 (mostly freeze-dried fruit) to $32.0M in 2024 on a pivot to freeze-dried candy sold through retailers, then fell sharply in 2025.",
+  "start_metric": {
+   "type": "revenue",
+   "value_usd": 428130,
+   "period": "FY2022",
+   "note": "SEC filings state revenue of approximately $428.1 thousand for the year ended Dec 31, 2022.",
+   "value": 428130,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "revenue",
+   "value_usd": 31992511,
+   "period": "FY2024",
+   "note": "FY2024 10-K statement of operations: $31,992,511 for the year ended Dec 31, 2024 (StatMuse shows $31,992K).",
+   "value": 31992511,
+   "currency": "USD"
+  },
+  "window_months": 24,
+  "levers": [
+   "Pivot from freeze-dried fruit to freeze-dried candy",
+   "Retail distribution: about 3,000 U.S. retail locations and national distributors",
+   "Vertically integrated in-house manufacturing capacity",
+   "Company social media presence (TikTok, Instagram, Facebook) alongside a category it describes as in need of revitalisation"
+  ],
+  "channels": [
+   "Grocery and mass retail",
+   "Club and discount retail",
+   "Distributors",
+   "E-commerce under 2% of sales"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": 41,
+   "funding": "Private placements of equity, equity-linked and debt securities; Nasdaq Capital Market listing May 2, 2024 (FY2024 10-K)",
+   "team_size": "86 full-time employees at Dec 31, 2024 (FY2024 10-K)",
+   "other": "Gross margin 41% in 2024 versus 20% in 2023 (company release). Net loss $3.7M in 2024 ($3,702,216). 2023 revenue $16.1M."
+  },
+  "timeline": [
+   {
+    "date": "2022",
+    "event": "Revenue about $428K, mainly from freeze-dried fruit and vegetables, before the candy pivot."
+   },
+   {
+    "date": "2023",
+    "event": "Revenue rises to $16.1M; Q4 2023 revenue $9.5M."
+   },
+   {
+    "date": "2024-05",
+    "event": "Common stock begins trading on Nasdaq Capital Market."
+   },
+   {
+    "date": "2024-Q1",
+    "event": "Q1 2024 revenue of $11.4M versus about $0.2M a year earlier."
+   },
+   {
+    "date": "2024-H2",
+    "event": "Q3 revenue $3.6M vs $5.0M a year earlier after the company delayed shipments over quality concerns; Q4 revenue $1.4M vs $9.5M amid competitive pressure, spillover from the pause and promotions. Key customers also signed exclusivities with larger entrants in 2024 (10-K)."
+   },
+   {
+    "date": "2025",
+    "event": "Exits manufacturing and direct sales for a commission distribution model; continuing-operations revenue shown as $0."
+   }
+  ],
+  "steal_checklist": [
+   "Ride a visible demand trend (freeze-dried candy) by shifting capacity quickly to the product pulling demand.",
+   "Own production capacity during a supply-constrained trend so shipments can scale with orders.",
+   "Land named retailers in bulk (club, discount, grocery) rather than relying on e-commerce.",
+   "Track gross margin while scaling; it rose from 20% to 41% for the year as volume grew, but fell to -88% in Q4 2024 when volume collapsed.",
+   "Treat trend categories as short-cycle and plan the next product before peak."
+  ],
+  "mistakes_or_risks": [
+   "Customer concentration: key customers signed exclusives with larger new entrants, cutting shelf space and revenue.",
+   "Revenue fell sharply in H2 2024 and 2025 and the company exited manufacturing, so the 10x was not sustained.",
+   "Heavy reliance on a single trend category with low barriers to entry."
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Sow Good Inc. Form 10-K for fiscal year ended Dec 31, 2024",
+    "publisher": "SEC EDGAR",
+    "url": "https://sec.gov/Archives/edgar/data/1490161/000095017025045749/sowg-20241231.htm",
+    "date": "2025-03-27",
+    "supports": "FY2024 revenue $32.0M and FY2023 $16.1M; 86 employees; about 3,000 retail locations; financing via private placements."
+   },
+   {
+    "title": "Sow Good Inc. Form 10-K for fiscal year ended Dec 31, 2025",
+    "publisher": "SEC EDGAR",
+    "url": "https://sec.gov/Archives/edgar/data/1490161/000119312526133385/sowg-20251231.htm",
+    "date": "2026-03-31",
+    "supports": "FY2022 revenue approximately $428.1 thousand; 2025 exit from manufacturing and shelf-space loss."
+   },
+   {
+    "title": "Sow Good Inc Common Stock Financials",
+    "publisher": "StatMuse Money",
+    "url": "http://www.statmuse.com/money/symbol/sowg/financials",
+    "date": "2026",
+    "supports": "Annual revenue $428K (2022), $16,070K (2023), $31,992K (2024)."
+   },
+   {
+    "title": "Sow Good Reports Fourth Quarter 2024 Results",
+    "publisher": "Sow Good Inc. via Yahoo Finance",
+    "url": "https://finance.yahoo.com/news/sow-good-reports-fourth-quarter-120000094.html",
+    "date": "2025-03-21",
+    "supports": "FY2024 revenue $32.0M vs $16.1M; gross margin 41% vs 20%."
+   },
+   {
+    "title": "Sow Good Reports Strong First Quarter 2024 Results",
+    "publisher": "Sow Good Inc.",
+    "url": "https://sowginc.com/sow-good-reports-strong-first-quarter-2024-results",
+    "date": "2024",
+    "supports": "Q1 2024 revenue $11.4M vs about $0.2M a year earlier"
+   },
+   {
+    "title": "Sow Good Reports Third Quarter 2024 Results",
+    "publisher": "GlobeNewswire",
+    "url": "https://globenewswire.com/news-release/2024/11/14/2981140/0/en/sow-good-reports-third-quarter-2024-results.html",
+    "date": "2024-11-14",
+    "supports": "Q3 2024 revenue $3.6M vs $5.0M; shipment delays over quality concerns"
+   }
+  ],
+  "confidence": "high",
+  "multiple": 74.7,
+  "status": "published",
+  "vertical_raw": "Food & Beverage (freeze-dried candy and snacks)"
+ },
+ {
+  "slug": "zalando",
+  "brand": "Zalando",
+  "url": "https://www.zalando.com",
+  "vertical": "Online retail & marketplaces",
+  "business_model": "DTC / online marketplace-retailer (Europe)",
+  "one_liner": "German online fashion retailer whose net turnover rose from EUR 6M in 2009, its first trading year after a late-2008 founding, to EUR 510M in 2011 (company figures).",
+  "start_metric": {
+   "type": "net revenue (turnover)",
+   "value_usd": null,
+   "period": "FY2009",
+   "note": "Original currency EUR 6 million (stated in EUR; no USD source). Press describes 2009 as first year after founding.",
+   "value": 6000000,
+   "currency": "EUR"
+  },
+  "end_metric": {
+   "type": "net revenue (turnover)",
+   "value_usd": null,
+   "period": "FY2011",
+   "note": "Original currency EUR 510 million, stated in Zalando annual accounts 2011 release. 2010 was EUR 150M.",
+   "value": 510000000,
+   "currency": "EUR"
+  },
+  "window_months": 24,
+  "levers": [
+   "Free delivery, free returns and a 30-day returns policy",
+   "Rapid country expansion: Austria 2009, Netherlands and France 2010, 12 European markets by mid-2012",
+   "Category expansion beyond shoes: over half of 2011 revenue outside the core shoe category",
+   "International mix: 50% of 2011 net turnover from outside Germany"
+  ],
+  "channels": [
+   "Online store (own platform)"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": null,
+   "funding": null,
+   "team_size": null,
+   "other": "Multiple 2011 vs 2010: 3.4x; 2010 vs 2009: 25x. Currency EUR; ratio 85x on same-currency basis."
+  },
+  "timeline": [
+   {
+    "date": "2008",
+    "event": "Zalando founded (first year of trading was 2009 per press)"
+   },
+   {
+    "date": "2009",
+    "event": "Net revenue EUR 6M in first year"
+   },
+   {
+    "date": "2010",
+    "event": "Net revenue EUR 150M"
+   },
+   {
+    "date": "2011",
+    "event": "Net revenue EUR 510M, more than tripling the prior year"
+   },
+   {
+    "date": "2012-07-20",
+    "event": "Annual accounts 2011 published"
+   }
+  ],
+  "steal_checklist": [
+   "Judge a launch by the slope of year two and three, not year one: 6M to 150M to 510M shows the curve a funded e-commerce play can follow.",
+   "Pair a clear customer promise (free delivery and returns, 30-day returns) with fast expansion into new markets and categories.",
+   "Treat scale as a capital and operations project too: this pace needs logistics and working capital planned ahead."
+  ],
+  "mistakes_or_risks": [
+   "Neither source discloses how the growth was financed; do not treat this as a bootstrap template.",
+   "Sources do not disclose margin or profitability for this period, so unit economics are unproven here."
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Annual Accounts 2011: Zalando's Turnover Reaches over 500 Million EUR",
+    "publisher": "Zalando corporate",
+    "url": "https://corporate.zalando.com/en/node/10265",
+    "date": "2012-07-20",
+    "supports": "Net revenue EUR 6M (2009), EUR 150M (2010), EUR 510M (2011)"
+   },
+   {
+    "title": "Zalando verdreifacht Nettoumsatz",
+    "publisher": "Textilwirtschaft",
+    "url": "https://www.textilwirtschaft.de/fashion-management/zalando-verdreifacht-nettoumsatz-100312",
+    "date": "2012-07-20",
+    "supports": "Net revenue 2011 EUR 510M, 2010 EUR 150M, 2009 EUR 6M (first year after founding)"
+   }
+  ],
+  "confidence": "high",
+  "multiple": 85.0,
+  "status": "published",
+  "vertical_raw": "Online fashion and footwear retail"
+ },
+ {
+  "slug": "zappos",
+  "brand": "Zappos",
+  "url": "https://www.zappos.com",
+  "vertical": "Online retail & marketplaces",
+  "business_model": "Online-first retailer (DTC e-commerce)",
+  "one_liner": "Reported gross sales grew from $8.6M in 2001 to $184M in 2004 (about 21x in 36 months), with no outside venture capital until Sequoia invested in 2004 (apart from $2M from Hsieh and Lin's Venture Frogs).",
+  "start_metric": {
+   "type": "gross sales",
+   "value_usd": 8600000,
+   "period": "FY2001",
+   "note": "Reported gross sales; Wikipedia and VentureBeat",
+   "value": 8600000,
+   "currency": "USD"
+  },
+  "end_metric": {
+   "type": "gross sales",
+   "value_usd": 184000000,
+   "period": "FY2004",
+   "note": "Company-reported gross merchandise sales",
+   "value": 184000000,
+   "currency": "USD"
+  },
+  "window_months": 36,
+  "levers": [
+   "Reinvesting most profits into growth rather than outside capital (per VentureBeat)",
+   "Customer service as the stated engine of growth (VentureBeat: 'on the back of great customer service')",
+   "Headcount scale-up planned from 5 people early on to 1,000+ by end 2005",
+   "Moved from San Francisco to Henderson, Nevada in 2004 (Footwear News); VentureBeat notes most of the company went to Las Vegas and Kentucky"
+  ],
+  "channels": [
+   "Direct web"
+  ],
+  "facts": {
+   "aov": null,
+   "gross_margin_pct": null,
+   "funding": "Venture Frogs invested $2M early; Sequoia invested in 2004 and again in 2005, $35M in total (Footwear News)",
+   "team_size": "Started with 5; CEO planned 1,000+ by end 2005",
+   "other": "Sales path: 2000 $1.6M, 2002 $32M, 2003 $70M (VentureBeat); profitable per VentureBeat in 2005"
+  },
+  "timeline": [
+   {
+    "date": "1999",
+    "event": "Founded as ShoeSite.com, renamed Zappos (July 1999)"
+   },
+   {
+    "date": "2000",
+    "event": "Gross sales $1.6M"
+   },
+   {
+    "date": "2001",
+    "event": "Gross sales $8.6M; Tony Hsieh becomes co-CEO"
+   },
+   {
+    "date": "2002",
+    "event": "Sales $32M"
+   },
+   {
+    "date": "2003",
+    "event": "Sales $70M"
+   },
+   {
+    "date": "2004",
+    "event": "Gross sales $184M; Sequoia invests; HQ moves to Henderson, Nevada"
+   }
+  ],
+  "steal_checklist": [
+   "Concentrate on one category and win on service before broadening.",
+   "Stay profitable and reinvest cash flow in growth to avoid early dilution.",
+   "Plan headcount ahead of sales growth (the CEO's plan was 1,000+ staff by end 2005; a plan, not a result).",
+   "Report one consistent sales definition (gross sales) every year so growth claims stay checkable."
+  ],
+  "mistakes_or_risks": [
+   "Sales are gross merchandise sales (before returns), as the company itself labels them.",
+   "Primary financial statements are not public; evidence is company-reported and press."
+  ],
+  "evidence_level": "Verified",
+  "sources": [
+   {
+    "title": "Zappos.com makes it look easy",
+    "publisher": "VentureBeat",
+    "url": "https://venturebeat.com/business/zapposcom-makes-it-look-easy",
+    "date": "2005-02",
+    "supports": "Sales 2000 $1.6M, 2001 $8.6M, 2002 $32M, 2003 $70M, 2004 $184M; no VC early, profitable, team plan"
+   },
+   {
+    "title": "Zappos",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Zappos",
+    "date": "accessed 2026-11-22",
+    "supports": "Gross sales $8.6M 2001 and $184M 2004; Venture Frogs and Sequoia funding; timeline"
+   },
+   {
+    "title": "Zappos CEO and COO blog (archived 2008)",
+    "publisher": "Zappos",
+    "url": "https://web.archive.org/web/20081223180509/http:/blogs.zappos.com/blogs/ceo-and-coo-blog",
+    "date": "2008-12",
+    "supports": "Company-published historical gross merchandise sales 2001 $8.6M to 2004 $184M"
+   },
+   {
+    "title": "Zappos milestone timeline",
+    "publisher": "Footwear News",
+    "url": "https://footwearnews.com/business/business/zappos-milestone-timeline-90566",
+    "date": "2009",
+    "supports": "2001 $8.6M and 2004 $184M gross sales; Sequoia invests 2004, second round 2005 totaling $35M; move from San Francisco to Henderson"
+   }
+  ],
+  "confidence": "medium",
+  "multiple": 21.4,
+  "status": "published",
+  "vertical_raw": "Online footwear and apparel retail"
+ }
+]

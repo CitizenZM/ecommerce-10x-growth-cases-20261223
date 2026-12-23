@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Analysis of our dataset of 26 e-commerce brands that grew 10x or more"
+authors:
+  - name: "10xgrowth.club"
+abstract: "An analysis of our dataset of 26 brands that grew 10x. Every number and chart on the source page is computed from the 26 case files."
+url: "https://10xgrowth.club/research"
